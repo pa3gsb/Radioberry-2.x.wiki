@@ -36,10 +36,7 @@ sudo apt-get install pigpio
 
 ### wiring PI
 Another library for controlling the IO of the RPI.
-sudo apt-get install git-core
-
-git clone git://git.drogon.net/wiringPi
-make
+sudo apt-get install wiringPi
 
 i2c
 sudo apt-get install libi2c-dev
