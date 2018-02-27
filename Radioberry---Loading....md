@@ -1,0 +1,28 @@
+# Radioberry initialisation
+
+Before using the radioberry some software must be loaded. This must be done after every powercycle or reboot.
+
+## Set Radioberry Supporting Clock
+	  
+	This program sets the (fysical pin 7) GPCLK0 pin to 10 Mhz.
+	This supporting clock is used for:
+		-) reset handler
+		-) iambic (cw keying) 
+		-) heartbeat
+		-) ad9866 spi controlling
+	It is an important clock but the timing is not used for	the ADC and DAC conversions.
+	This program must be called (clock must be set first) before loading the firmware.
+
+run : sudo ./rbclock
+
+The code can be found at : https://github.com/pa3gsb/Radioberry-2.x/tree/master/software/rb-clock
+
+## Loading Firmaware
+
+The FPGA must be loaded with the firmware. 
+
+The program will load the firmware, this file must be called 'radioberry.rbf' (raw binary file)
+
+run : sudo ./loadFPGA
+
+The code can be found at :  https://github.com/pa3gsb/Radioberry-2.x/tree/master/software/firmwareloader
