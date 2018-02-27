@@ -32,10 +32,12 @@ sudo service vsftpd restart
 
 ### pigpio
 Library for controlling the IO of the RPI.
+
 sudo apt-get install pigpio
 
 ### wiring PI
 Another library for controlling the IO of the RPI.
+
 sudo apt-get install wiringPi
 
 i2c
