@@ -1,4 +1,4 @@
-# Radioberry WIKI menu
+# Radioberry
 * [Home][home]
 * [User manual][raspberrypi]
 * [Radioberry---PIHPSDR][pihpsdr]
