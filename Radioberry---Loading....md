@@ -17,7 +17,7 @@ run : sudo ./rbclock
 
 The code can be found at : https://github.com/pa3gsb/Radioberry-2.x/tree/master/software/rb-clock
 
-## Loading Firmaware
+## Loading Firmware
 
 The FPGA must be loaded with the firmware. 
 
