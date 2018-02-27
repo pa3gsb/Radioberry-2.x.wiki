@@ -1,6 +1,6 @@
 # Radioberry
 * [Home][home]
-* [User manual][raspberrypi]
+* [Raspberry][raspberrypi]
 * [Radioberry---PIHPSDR][pihpsdr]
 
 [home]: https://github.com/pa3gsb/Radioberry-2.x/wiki
