@@ -1,6 +1,6 @@
 # Radioberry
 * [Home][home]
-* [Raspberry][raspberrypi]
+* [Raspberry PI][raspberrypi]
 * [Loading Radioberry][radioberry]
 * [Radioberry---PIHPSDR][pihpsdr]
 
