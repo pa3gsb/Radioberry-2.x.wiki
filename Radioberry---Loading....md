@@ -26,3 +26,21 @@ The program will load the firmware, this file must be called 'radioberry.rbf' (r
 run : sudo ./loadFPGA
 
 The code can be found at :  https://github.com/pa3gsb/Radioberry-2.x/tree/master/software/firmwareloader
+
+## GPIO-Monitor
+
+The radio hat does not contain any LEDs for indication purposes. 
+
+A cheaper solution in presented by a monitor program (found at https://github.com/rricharz/pi-gpio-display)
+
+run : ./gpio-monitor
+
+Resulting in following view:
+ 
+![Radioberry-2.x](https://github.com/pa3gsb/RadioBerry-2.x/blob/master//docs/gallery/gpio-monitor.PNG)
+
+This view tells the following after loading the firmware:
+
+The fysical pin 32 shows the presence of the 10 MHz clock, blinking per second.
+The fysical pin 16 shows the presence of the DAC/ADC clock, in receive mode blinking per second, 
+in transmit mode blinking twice a second.
