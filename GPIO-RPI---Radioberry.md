@@ -53,10 +53,21 @@
 
   <tr>
     <td>10 MHz</td>
-    <td> fpga ?</td> 
+    <td>15</td> 
     <td> 4 </td>
     <td>7</td>
     <td>8</td>
+    <td> 14 </td>
+    <td> - </td> 
+    <td> No use</td>
+  </tr>
+
+  <tr>
+    <td>Ground</td>
+    <td> - </td> 
+    <td> - </td>
+    <td>9</td>
+    <td>10</td>
     <td> 14 </td>
     <td> - </td> 
     <td> No use</td>
