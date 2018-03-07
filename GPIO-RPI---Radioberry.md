@@ -139,4 +139,48 @@
     <td>Ground</td>
   </tr>
 
+  <tr>
+    <td>SCLK</td>
+    <td>58</td> 
+    <td>11</td>
+    <td>23</td>
+    <td>24</td>
+    <td>8</td>
+    <td>51</td> 
+    <td>CE0</td>
+  </tr>
+
+  <tr>
+    <td>Ground</td>
+    <td>-</td> 
+    <td>-</td>
+    <td>25</td>
+    <td>26</td>
+    <td>7</td>
+    <td>50</td> 
+    <td>CE1</td>
+  </tr>
+
+  <tr>
+    <td>No use</td>
+    <td>-</td> 
+    <td>-</td>
+    <td>27</td>
+    <td>28</td>
+    <td>-</td>
+    <td>-</td> 
+    <td>No use</td>
+  </tr>
+
+  <tr>
+    <td>NOT USED YET</td>
+    <td>32</td> 
+    <td>5</td>
+    <td>29</td>
+    <td>30</td>
+    <td>-</td>
+    <td>-</td> 
+    <td>Ground</td>
+  </tr>
+
 </table>
