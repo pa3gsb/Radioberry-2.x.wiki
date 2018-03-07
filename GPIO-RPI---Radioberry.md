@@ -1,12 +1,8 @@
-
-
 # GPIO - Radioberry
 
-	
+## Raspberry PI GPIO EXPANSION J8
 
-
-
-
+The table shows the coupling to the radioberry radio card.
 
 <table style="width:100%">
 
@@ -191,7 +187,7 @@
     <td>32</td>
     <td>12</td>
     <td>49</td> 
-    <td>NOT USED YET</td>
+    <td>rb_info_1</td>
   </tr>
 
  <tr>
