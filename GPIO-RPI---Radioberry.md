@@ -52,7 +52,7 @@
   </tr>
 
   <tr>
-    <td>GPCLK0 - 10 MHz.</td>
+    <td>10 MHz</td>
     <td> fpga ?</td> 
     <td> 4 </td>
     <td>7</td>
