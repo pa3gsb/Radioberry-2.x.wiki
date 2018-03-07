@@ -32,7 +32,7 @@
   </tr>
   <tr>
     <td> i2c-SDA</td>
-    <td> fpga ? </td> 
+    <td>119</td> 
     <td>2</td>
     <td>3</td>
     <td>4</td>
@@ -42,7 +42,7 @@
   </tr>
   <tr>
     <td>i2c-SCL</td>
-    <td> fpga ?</td> 
+    <td>115</td> 
     <td> 3 </td>
     <td>5</td>
     <td>6</td>
