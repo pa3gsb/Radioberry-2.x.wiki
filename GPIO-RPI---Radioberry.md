@@ -73,5 +73,38 @@
     <td> No use</td>
   </tr>
 
+  <tr>
+    <td>cwPTT_Alert</td>
+    <td>113</td> 
+    <td>17</td>
+    <td>11</td>
+    <td>12</td>
+    <td>18</td>
+    <td>33</td> 
+    <td>key_dot_rpi</td>
+  </tr>
+
+  <tr>
+    <td>NCONFIG</td>
+    <td>14</td> 
+    <td>27</td>
+    <td>13</td>
+    <td>14</td>
+    <td>-</td>
+    <td>-</td> 
+    <td>Ground</td>
+  </tr>
+
+  <tr>
+    <td>CONF_DONE</td>
+    <td>92</td> 
+    <td>22</td>
+    <td>15</td>
+    <td>16</td>
+    <td>23</td>
+    <td>39</td> 
+    <td>rb_info_2</td>
+  </tr>
+
 
 </table>
