@@ -183,4 +183,37 @@
     <td>Ground</td>
   </tr>
 
+ <tr>
+    <td>GPCLK2</td>
+    <td>54</td> 
+    <td>6</td>
+    <td>31</td>
+    <td>32</td>
+    <td>12</td>
+    <td>49</td> 
+    <td>NOT USED YET</td>
+  </tr>
+
+ <tr>
+    <td>DATA[0]</td>
+    <td>13</td> 
+    <td>13</td>
+    <td>33</td>
+    <td>34</td>
+    <td>-</td>
+    <td>-</td> 
+    <td>Ground</td>
+  </tr>
+
+ <tr>
+    <td>key_dash_rpi</td>
+    <td>44</td> 
+    <td>19</td>
+    <td>35</td>
+    <td>36</td>
+    <td>16</td>
+    <td>46</td> 
+    <td>rx2_FIFOEmpty</td>
+  </tr>
+
 </table>
