@@ -28,34 +28,34 @@ Connector CN301
     <td>3</td>
     <td>4</td>
     <td>143</td>
-    <td>filter[0]</td>
+    <td>filter[0]; frequency > 24000000</td>
   </tr>
 
   <tr>
-    <td>filter[1]</td>
+    <td>filter[1]; frequency > 20000000</td>
     <td>142</td>
     <td>5</td>
     <td>6</td>
     <td>141</td>
-    <td>filter[2]</td>
+    <td>filter[2]; frequency > 16500000</td>
   </tr>
 
   <tr>
-    <td>filter[3]</td>
+    <td>filter[3]; frequency > 8000000</td>
     <td>137</td>
     <td>7</td>
     <td>8</td>
     <td>136</td>
-    <td>filter[4]</td>
+    <td>filter[4]; frequency > 5000000</td>
   </tr>
 
   <tr>
-    <td>filter[5]</td>
+    <td>filter[5]; frequency > 2500000</td>
     <td>135</td>
     <td>9</td>
     <td>10</td>
     <td>133</td>
-    <td>filter[6]</td>
+    <td>filter[6]; other freq</td>
   </tr>
 
   <tr>
