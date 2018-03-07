@@ -68,7 +68,7 @@
     <td> - </td>
     <td>9</td>
     <td>10</td>
-    <td> 14 </td>
+    <td> - </td>
     <td> - </td> 
     <td> No use</td>
   </tr>
