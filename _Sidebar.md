@@ -4,7 +4,7 @@
 * [Loading Radioberry][radioberry]
 * [Radioberry---PIHPSDR][pihpsdr]
 * [GPIO - Radioberry][gpio]
-* [Radioberry IO] [rbio]
+* [Radioberry IO][rbio]
 
 [home]: https://github.com/pa3gsb/Radioberry-2.x/wiki
 [raspberrypi]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Raspberry-PI-Setup
