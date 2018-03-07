@@ -23,12 +23,84 @@ Connector CN301
     <td>3V3</td>
   </tr>
   <tr>
-    <td>IO-01</td>
+    <td>ptt_out</td>
     <td>144</td>
     <td>3</td>
-    <td>2</td>
+    <td>4</td>
     <td>143</td>
-    <td>IO-02</td>
+    <td>filter[0]</td>
+  </tr>
+
+  <tr>
+    <td>filter[1]</td>
+    <td>142</td>
+    <td>5</td>
+    <td>6</td>
+    <td>141</td>
+    <td>filter[2]</td>
+  </tr>
+
+  <tr>
+    <td>filter[3]</td>
+    <td>137</td>
+    <td>7</td>
+    <td>8</td>
+    <td>136</td>
+    <td>filter[4]</td>
+  </tr>
+
+  <tr>
+    <td>filter[5]</td>
+    <td>135</td>
+    <td>9</td>
+    <td>10</td>
+    <td>133</td>
+    <td>filter[6]</td>
+  </tr>
+
+  <tr>
+    <td>not used yet</td>
+    <td>132</td>
+    <td>11</td>
+    <td>12</td>
+    <td>125</td>
+    <td>not used yet</td>
+  </tr>
+
+  <tr>
+    <td>KEY_DASH</td>
+    <td>121</td>
+    <td>13</td>
+    <td>14</td>
+    <td>120</td>
+    <td>KEY_DOT</td>
+  </tr>
+
+  <tr>
+    <td>not used yet</td>
+    <td>119</td>
+    <td>15</td>
+    <td>16</td>
+    <td>115</td>
+    <td>not used yet</td>
+  </tr>
+
+  <tr>
+    <td>SDA</td>
+    <td>pi</td>
+    <td>17</td>
+    <td>18</td>
+    <td>pi</td>
+    <td>SCL</td>
+  </tr>
+
+  <tr>
+    <td>Ground</td>
+    <td>-</td>
+    <td>15</td>
+    <td>20</td>
+    <t9>-</td>
+    <td>Ground</td>
   </tr>
 
 </table
