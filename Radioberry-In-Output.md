@@ -2,8 +2,6 @@
 
 Connector CN301
 
-
-
 <table style="width:100%">
 
   <tr>
