@@ -3,7 +3,7 @@
 * [Raspberry PI][raspberrypi]
 * [Loading Radioberry][radioberry]
 * [Radioberry---PIHPSDR][pihpsdr]
-* [GPIO ][gpio]
+* [GPIO - Radioberry][gpio]
 
 [home]: https://github.com/pa3gsb/Radioberry-2.x/wiki
 [raspberrypi]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Raspberry-PI-Setup
