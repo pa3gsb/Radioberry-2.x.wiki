@@ -106,5 +106,37 @@
     <td>rb_info_2</td>
   </tr>
 
+  <tr>
+    <td>3V3</td>
+    <td>-</td> 
+    <td>-</td>
+    <td>17</td>
+    <td>18</td>
+    <td>24</td>
+    <td>12</td> 
+    <td>DCLK</td>
+  </tr>
+
+  <tr>
+    <td>MOSI</td>
+    <td>60</td> 
+    <td>10</td>
+    <td>19</td>
+    <td>20</td>
+    <td> - </td>
+    <td> - </td> 
+    <td>Ground</td>
+  </tr>
+
+  <tr>
+    <td>MISO</td>
+    <td>59</td> 
+    <td>9</td>
+    <td>21</td>
+    <td>22</td>
+    <td>25</td>
+    <td>31</td> 
+    <td>Ground</td>
+  </tr>
 
 </table>
