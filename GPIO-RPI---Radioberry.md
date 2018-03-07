@@ -235,3 +235,6 @@ The table shows the coupling to the radioberry radio card.
   </tr>
 
 </table>
+
+Per function some more detailed information will be given....
+
