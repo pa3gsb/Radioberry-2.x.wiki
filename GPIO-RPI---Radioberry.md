@@ -216,4 +216,26 @@
     <td>rx2_FIFOEmpty</td>
   </tr>
 
+ <tr>
+    <td>NSTATUS</td>
+    <td>9</td> 
+    <td>26</td>
+    <td>37</td>
+    <td>38</td>
+    <td>20</td>
+    <td>43</td> 
+    <td>txFIFOFull</td>
+  </tr>
+
+ <tr>
+    <td>Ground</td>
+    <td>-</td> 
+    <td>-</td>
+    <td>39</td>
+    <td>40</td>
+    <td>21</td>
+    <td>42</td> 
+    <td>ptt_in</td>
+  </tr>
+
 </table>
