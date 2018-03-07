@@ -11,14 +11,14 @@
 <table style="width:100%">
 
   <tr>
-    <th>functie</th>
+    <th>function</th>
     <th>fpga</th>
     <th>BCM</th>
     <th>Pin</th>
     <th>Pin</th>
     <th>BCM</th> 
     <th>fpga</th>
-    <th>functie</th>
+    <th>function</th>
   </tr>
   <tr>
     <td> 3V3 </td>
@@ -49,6 +49,17 @@
     <td> - </td>
     <td> - </td> 
     <td> Ground</td>
+  </tr>
+
+  <tr>
+    <td>GPCLK0 - 10 MHz.</td>
+    <td> fpga ?</td> 
+    <td> 4 </td>
+    <td>7</td>
+    <td>8</td>
+    <td> 14 </td>
+    <td> - </td> 
+    <td> No use</td>
   </tr>
 
 
