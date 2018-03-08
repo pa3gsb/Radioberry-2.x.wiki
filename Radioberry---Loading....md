@@ -23,6 +23,10 @@ The FPGA must be loaded with the firmware.
 
 The program will load the firmware, this file must be called 'radioberry.rbf' (raw binary file)
 
+(Get from the output_files folder the file radioberry-10CL016.rbf and rename to radioberry.rbf)
+
+** I will make a simple setup routine; promised!
+
 run : sudo ./loadFPGA
 
 The code can be found at :  https://github.com/pa3gsb/Radioberry-2.x/tree/master/software/firmwareloader
