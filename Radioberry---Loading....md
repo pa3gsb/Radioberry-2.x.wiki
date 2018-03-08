@@ -23,7 +23,8 @@ The FPGA must be loaded with the firmware.
 
 The program will load the firmware, this file must be called 'radioberry.rbf' (raw binary file)
 
-(Get from the output_files folder the file radioberry-10CL016.rbf and rename to radioberry.rbf)
+(For CL016 FPGA: Get from the output_files folder the file radioberry-10CL016.rbf and rename to radioberry.rbf
+ For CL025 FPGA: Get from the output_files folder the file radioberry.rbf )
 
 ** I will make a simple setup routine; promised!
 
