@@ -106,10 +106,19 @@ Take care, signals are not buffered and are directly connected to the FPGA.
     <td>Ground</td>
   </tr>
 
-</table
+</table>
 
-### Remarks
-</br>
+## Remarks
+
+For bandfilter switching iam thinking of an i2c based solution..... 
+
+Pin 9 and 10 ; reqular IO or adding LVDS if termination is required place R306
+But for now use for bandfilter.
+
 Pin 11 and 12; reqular IO or adding LVDS if termination is required place R305
+
+Pin 13 and 14; by placing R307 and R308 (or using the FPGA internal pull up) makes fast io or i2c extension possible.
+But for now the dot and dashes for cw keyer.
+
 Pin 15 and 16; by placing R303 and R304 (or using the FPGA internal pull up) makes fast io or i2c extension possible.
 
