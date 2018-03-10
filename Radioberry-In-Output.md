@@ -97,7 +97,7 @@ Connector CN301
     <td>-</td>
     <td>15</td>
     <td>20</td>
-    <t9>-</td>
+    <td>-</td>
     <td>Ground</td>
   </tr>
 
