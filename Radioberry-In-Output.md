@@ -1,7 +1,12 @@
 
+# Radioberry In and Output
 
-Connector CN301
+In and Output uses the Connector CN301.
 
+Take care, signals are not buffered and are directly connected to the FPGA.
+
+
+## Pin connections
 <table style="width:100%">
 
   <tr>
@@ -26,34 +31,34 @@ Connector CN301
     <td>3</td>
     <td>4</td>
     <td>143</td>
-    <td>filter[0]; frequency > 24000000</td>
+    <td>logic high if  frequency > 24000000</td>
   </tr>
 
   <tr>
-    <td>filter[1]; frequency > 20000000</td>
+    <td>logic high if  frequency  > 20000000</td>
     <td>142</td>
     <td>5</td>
     <td>6</td>
     <td>141</td>
-    <td>filter[2]; frequency > 16500000</td>
+    <td>logic high if  frequency  > 16500000</td>
   </tr>
 
   <tr>
-    <td>filter[3]; frequency > 8000000</td>
+    <td>logic high if  frequency  > 8000000</td>
     <td>137</td>
     <td>7</td>
     <td>8</td>
     <td>136</td>
-    <td>filter[4]; frequency > 5000000</td>
+    <td>logic high if  frequency  > 5000000</td>
   </tr>
 
   <tr>
-    <td>filter[5]; frequency > 2500000</td>
+    <td>logic high if  frequency  > 2500000</td>
     <td>135</td>
     <td>9</td>
     <td>10</td>
     <td>133</td>
-    <td>filter[6]; other freq</td>
+    <td>logic high for all other frequencues</td>
   </tr>
 
   <tr>
@@ -84,12 +89,12 @@ Connector CN301
   </tr>
 
   <tr>
-    <td>SDA</td>
+    <td>SDA from J8 RPI</td>
     <td>pi</td>
     <td>17</td>
     <td>18</td>
     <td>pi</td>
-    <td>SCL</td>
+    <td>SCL from J8 RPI</td>
   </tr>
 
   <tr>
@@ -102,3 +107,9 @@ Connector CN301
   </tr>
 
 </table
+
+### Remarks
+</br>
+Pin 11 and 12; reqular IO or adding LVDS if termination is required place R305
+Pin 15 and 16; by placing R303 and R304 (or using the FPGA internal pull up) makes fast io or i2c extension possible.
+
