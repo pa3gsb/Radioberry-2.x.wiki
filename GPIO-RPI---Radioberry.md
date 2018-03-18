@@ -191,7 +191,7 @@ The table shows the coupling to the radioberry radio card.
   </tr>
 
  <tr>
-    <td>DATA[0] en rxFIFOEmpty</td>
+    <td>DATA[0] and rxFIFOEmpty</td>
     <td>13</td> 
     <td>13</td>
     <td>33</td>
