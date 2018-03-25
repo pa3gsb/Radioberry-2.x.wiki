@@ -29,6 +29,8 @@ After installing the following configuration must take place:
 
 ### RPI Config :   check SSH, VNC, SPI and I2C
 
+
+
 ### FTP Server
 Iam using the FTP server to transfer files between PC an RPI using FileZilla.
 sudo  apt-get install vsftpd
