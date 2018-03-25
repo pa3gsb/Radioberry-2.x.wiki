@@ -20,6 +20,8 @@ Download
 Extract
 Unzip the downloaded file and copy all the files to the formatted SD card.
 
+![ddddddd](https://github.com/pa3gsb/Radioberry-2.x/tree/master/docs/wiki/rpi-config-select.JPEG)
+
 The above short instruction can also be found at [Raspberry Pi Setup](https://www.raspberrypi.org/help/noobs-setup/2/)
 
 ## First Start and Setup 
