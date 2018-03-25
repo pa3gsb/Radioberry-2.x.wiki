@@ -27,6 +27,10 @@ Connect to a network and boot the RPI.
 
 After installing the following configuration must take place:
 
+
+
+[[https://github.com/pa3gsb/Radioberry-2.x/tree/master/docs/wiki/rpi-config-select.JPG]]
+
 ### RPI Config :   check SSH, VNC, SPI and I2C
 
 
