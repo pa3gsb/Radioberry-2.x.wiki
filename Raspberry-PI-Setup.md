@@ -20,8 +20,6 @@ Download
 Extract
 Unzip the downloaded file and copy all the files to the formatted SD card.
 
-![ddddddd](https://github.com/pa3gsb/Radioberry-2.x/tree/master/docs/wiki/rpi-config-select.JPEG)
-
 The above short instruction can also be found at [Raspberry Pi Setup](https://www.raspberrypi.org/help/noobs-setup/2/)
 
 ## First Start and Setup 
@@ -30,11 +28,12 @@ Connect to a network and boot the RPI.
 After installing the following configuration must take place:
 
 
-![Select RPI configuration setup](https://github.com/pa3gsb/Radioberry-2.x/tree/master/docs/wiki/rpi-config-select.jpg)
+[[images/rpi-config-select.jpg]]
 
 
 ### RPI Config :   check SSH, VNC, SPI and I2C
 
+[[images/rpi-config.JPG]]
 
 
 ### FTP Server
