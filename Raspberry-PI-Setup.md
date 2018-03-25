@@ -26,15 +26,9 @@ The above short instruction can also be found at [Raspberry Pi Setup](https://ww
 Connect to a network and boot the RPI.
 
 After installing the following configuration must take place:
-
-
 [[images/rpi-config-select.jpg]]
-
-
 ### RPI Config :   check SSH, VNC, SPI and I2C
-
 [[images/rpi-config.JPG]]
-
 
 ### FTP Server
 Iam using the FTP server to transfer files between PC an RPI using FileZilla.
