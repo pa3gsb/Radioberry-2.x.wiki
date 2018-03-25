@@ -29,7 +29,7 @@ After installing the following configuration must take place:
 
 
 
-[[https://github.com/pa3gsb/Radioberry-2.x/tree/master/docs/wiki/rpi-config-select.JPG] | alt=test]
+[[https://github.com/pa3gsb/Radioberry-2.x/tree/master/docs/wiki/rpi-config-select.jpg] | alt=test]
 
 ### RPI Config :   check SSH, VNC, SPI and I2C
 
