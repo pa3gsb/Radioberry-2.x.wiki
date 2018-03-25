@@ -36,4 +36,7 @@ cd pihpsdr
 Removing the comment indicator '#' before the option RADIOBERRY. 
 
 ## Running
-..... 
+
+First load the firmware and start then sudo ./pihpsdr
+
+And you are in business!
