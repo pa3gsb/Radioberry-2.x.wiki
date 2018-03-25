@@ -13,7 +13,10 @@ Before using the radioberry some software must be loaded. This must be done afte
 	It is an important clock but the timing is not used for	the ADC and DAC conversions.
 	This program must be called (clock must be set first) before loading the firmware.
 
+build: make 
 run : sudo ./rbclock
+
+
 
 The code can be found at : https://github.com/pa3gsb/Radioberry-2.x/tree/master/software/rb-clock
 
@@ -21,14 +24,16 @@ The code can be found at : https://github.com/pa3gsb/Radioberry-2.x/tree/master/
 
 The FPGA must be loaded with the firmware. 
 
-The program will load the firmware, this file must be called 'radioberry.rbf' (raw binary file)
+The program will load the firmware. 
 
-(For CL016 FPGA: Get from the output_files folder the file radioberry-10CL016.rbf and rename to radioberry.rbf
- For CL025 FPGA: Get from the output_files folder the file radioberry.rbf )
+build: make loadFPGA
 
-** I will make a simple setup routine; promised!
+Depending on the installed FPGA the call must look like:
 
-run : sudo ./loadFPGA
+run : sudo ./loadFPGA CL016
+of 
+run : sudo ./loadFPGA CL025
+
 
 The code can be found at :  https://github.com/pa3gsb/Radioberry-2.x/tree/master/software/firmwareloader
 
