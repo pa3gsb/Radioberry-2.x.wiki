@@ -10,11 +10,11 @@ First the WDSP library must be build.
 
 Before that the following dependencies must be installed:
 
-sudo apt-get install libfftw3-dev
-sudo apt-get install libgtk-3-dev
-sudo apt-get install libasound2-dev
-sudo apt-get install libusb-1.0-0-dev
-sudo apt-get install wiringPi
+sudo apt-get install libfftw3-dev </br>
+sudo apt-get install libgtk-3-dev </br>
+sudo apt-get install libasound2-dev </br>
+sudo apt-get install libusb-1.0-0-dev </br>
+sudo apt-get install wiringPi </br>
 
 If you do not have git already installed then enter the following command:
 sudo apt-get install git
