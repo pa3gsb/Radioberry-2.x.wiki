@@ -13,7 +13,8 @@ Before using the radioberry some software must be loaded. This must be done afte
 	It is an important clock but the timing is not used for	the ADC and DAC conversions.
 	This program must be called (clock must be set first) before loading the firmware.
 
-build: make 
+build: make
+
 run : sudo ./rbclock
 
 
@@ -31,7 +32,9 @@ build: make loadFPGA
 Depending on the installed FPGA the call must look like:
 
 run : sudo ./loadFPGA CL016
-of 
+
+or 
+
 run : sudo ./loadFPGA CL025
 
 
