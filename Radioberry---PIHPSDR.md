@@ -39,7 +39,7 @@ If you want to use the CW option remove the # indicator before LOCALCW_INCLUDE=L
 
 ## Setup
 
-
+[[images/gpio-setup.JPG]]
 
 ## Running
 
