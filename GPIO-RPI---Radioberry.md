@@ -132,7 +132,7 @@ The table shows the coupling to the radioberry radio card.
     <td>22</td>
     <td>25</td>
     <td>31</td> 
-    <td>Ground</td>
+    <td>NOT USED YET</td>
   </tr>
 
   <tr>
