@@ -45,6 +45,12 @@ Hereby an overview of the GPIO settings:
 Pay attention!!
 Do not use Enable E2 and E3 option; these options are using pins (hard coded) which are used by the radioberry.
 
+The CW buttons are using the BCM pin numbers, 18 and 19. (wiringPi pins  1 and 24)
+
+For the other configuration setting the wiringPI numbers are used.
+
+Radioberry uses 23, 27, 28, 29, 10, 11, 12, 13, 14, 0. 
+
 
 ## Running
 
