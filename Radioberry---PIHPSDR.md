@@ -51,6 +51,8 @@ For the other configuration setting the wiringPI numbers are used.
 
 Radioberry uses 23, 27, 28, 29, 10, 11, 12, 13, 14, 0. do not use the numbers for gpio extensions.
 
+Detailed information about GPIO - Radioberry connections: [GPIO - Radioberry](https://github.com/pa3gsb/Radioberry-2.x/wiki/GPIO-RPI---Radioberry)
+
 
 ## Running
 
