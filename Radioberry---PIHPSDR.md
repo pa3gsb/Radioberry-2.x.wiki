@@ -35,6 +35,12 @@ cd pihpsdr
 
 Removing the comment indicator '#' before the option RADIOBERRY. 
 
+If you want to use the CW option remove the # indicator before LOCALCW_INCLUDE=LOCALCW and GPIO_INCLUDE=GPIO
+
+## Setup
+
+
+
 ## Running
 
 First load the firmware and start then sudo ./pihpsdr
