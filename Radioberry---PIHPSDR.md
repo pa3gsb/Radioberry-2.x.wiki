@@ -38,8 +38,13 @@ Removing the comment indicator '#' before the option RADIOBERRY.
 If you want to use the CW option remove the # indicator before LOCALCW_INCLUDE=LOCALCW and GPIO_INCLUDE=GPIO
 
 ## Setup
+Hereby an overview of the GPIO settings:
 
 [[images/gpio-setup.JPG]]
+
+Pay attention!!
+Do not use Enable E2 and E3 option; these options are using pins (hard coded) which are used by the radioberry.
+
 
 ## Running
 
