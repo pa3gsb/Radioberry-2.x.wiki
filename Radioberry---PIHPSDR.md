@@ -49,7 +49,7 @@ The CW buttons are using the BCM pin numbers, 18 and 19. (wiringPi pins  1 and 2
 
 For the other configuration setting the wiringPI numbers are used.
 
-Radioberry uses 23, 27, 28, 29, 10, 11, 12, 13, 14, 0. 
+Radioberry uses 23, 27, 28, 29, 10, 11, 12, 13, 14, 0. do not use the numbers for gpio extensions.
 
 
 ## Running
