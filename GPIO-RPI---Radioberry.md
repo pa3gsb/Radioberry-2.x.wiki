@@ -191,7 +191,7 @@ The table shows the coupling to the radioberry radio card.
   </tr>
 
  <tr>
-    <td>DATA[0] and rxFIFOEmpty</td>
+    <td>DATA[0] and rx1_samples</td>
     <td>13</td> 
     <td>13</td>
     <td>33</td>
@@ -209,7 +209,7 @@ The table shows the coupling to the radioberry radio card.
     <td>36</td>
     <td>16</td>
     <td>46</td> 
-    <td>rx2_FIFOEmpty</td>
+    <td>rx2_samples</td>
   </tr>
 
  <tr>
