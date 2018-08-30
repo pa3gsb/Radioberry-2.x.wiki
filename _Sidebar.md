@@ -5,6 +5,7 @@
 * [Radioberry---PIHPSDR][pihpsdr]
 * [GPIO - Radioberry][gpio]
 * [Radioberry IO][rbio]
+* [piHPSDR - CW][rbcw]
 
 [home]: https://github.com/pa3gsb/Radioberry-2.x/wiki
 [raspberrypi]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Raspberry-PI-Setup
@@ -12,3 +13,4 @@
 [pihpsdr]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR
 [gpio]: https://github.com/pa3gsb/Radioberry-2.x/wiki/GPIO-RPI---Radioberry
 [rbio]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-In-Output
+[rbcw]: https://github.com/pa3gsb/Radioberry-2.x/wiki/piHPSDR-running-CW-mode
