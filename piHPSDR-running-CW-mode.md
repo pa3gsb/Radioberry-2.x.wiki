@@ -1,8 +1,8 @@
 # Radioberry running piHPSDR in CW-Mode
 
 Radioberry is supporting: 
-protocol-1 (p-1)
-protocol-2 (p-2) is under development.
+* protocol-1 (p-1)
+* protocol-2 (p-2) is under development.
 by using a hermeslite program.
 
 For CW the implementation for p-1 and p-2 is different.
