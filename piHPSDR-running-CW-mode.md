@@ -15,9 +15,9 @@ gpio
 
 ## piHPSDR setup
 
-[[images/cw-menu.jpg]]
+[[images/cw-menu.JPG]]
 
-[[images/cw-gpio.jpg]]
+[[images/cw-gpio.JPG]]
 
 
 ## protocol-1 
