@@ -1,12 +1,9 @@
-Radioberry running piHPSDR in CW-Mode
-
--------------------------------------
+# Radioberry running piHPSDR in CW-Mode
 
 Radioberry is supporting: 
 protocol-1 (p-1)
 protocol-2 (p-2) is under development.
 by using a hermeslite program.
-
 
 For CW the implementation for p-1 and p-2 is different.
 
@@ -16,16 +13,14 @@ Compiling or building piHPSDR, using the make command you need to uncheck the op
 localcw
 gpio
 
-piHPSDR setup
-+++++++++++++
+## piHPSDR setup
 
-<screen gpio >
+[[images/cw-menu.jpg]]
 
-<screen cw setup>
+[[images/cw-gpio.jpg]]
 
 
-protocol-1 
-++++++++++
+## protocol-1 
 
 Credits for Christoph DL1YCF! He did almost all the work to get the CW running at the RPI.
 
@@ -39,8 +34,7 @@ where to find keyer connection keyer see link:
 https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-In-Output
 
 
-protocol-2
-++++++++++
+## protocol-2
 
 As mentioned before, p-2 does transfer sidetone, speed and other pihpsdr cw setup parameters. 
 Enabling the implementation of CW in the FPGA using the settings in CW setup menu of the pihpsdr.
