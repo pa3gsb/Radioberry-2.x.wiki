@@ -1,6 +1,6 @@
 # PIHPSDR 
 
-## Building PIHPSDR
+## Building WDSP
 
 To setup the excellent pihpsdr software, follow the instructions which can be found at: https://github.com/g0orx/pihpsdr/blob/master/release/documentation/pihpsdr-build.pdf 
 
@@ -28,6 +28,8 @@ If it compiles OK then run the commands:
 sudo make install
 sudo ldconfig
 
+
+## Building PIHPSDR
 
 git clone https://github.com/g0orx/pihpsdr
 

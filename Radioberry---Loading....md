@@ -1,59 +1,64 @@
-# Radioberry initialisation
+# Radioberry configurations
 
-Before using the radioberry some software must be loaded. This must be done after every powercycle or reboot.
+In principal there are 2 types of configurations for the Radioberry available:
 
-## Set Radioberry Supporting Clock
-	  
-	This program sets the (fysical pin 7) GPCLK0 pin to 10 Mhz.
-	This supporting clock is used for:
-		-) reset handler
-		-) iambic (cw keying) 
-		-) heartbeat
-		-) ad9866 spi controlling
-	It is an important clock but the timing is not used for	the ADC and DAC conversions.
-	This program must be called (clock must be set first) before loading the firmware.
+		-) Standalone
+		-) Emulator 
 
-build: make
+The configuration of your choice will do influence the use of the GPIO J8 expansion port of the RPI 
+and the radioberry IO.
+Pay attention when switching from configuration; that the right IO connections are made.
 
-run : sudo ./rbclock
+## Standalone
+
+For the radioberry there are two preferable SDR programs available:
+
+		-) pihpsdr by John Melton, G0ORX.
+		-) Quisk by Jim Ahlstrom, N2ADR
+
+For the standalone mode, using pihpsdr a release is created.
+The release can be found at : https://github.com/pa3gsb/Radioberry-2.x/releases/tag/2018.10.0
+
+Follow the instructions as given for the release!
+
+Running your rpi connected to the internet you can use in a command window the following command to retrieve the archive:
+
+	wget https://github.com/pa3gsb/Radioberry-2.x/releases/download/2018.10.0/release_2018.10.0.tar
+	
+(Example for getting the standalone 2018.10.0 release)
+
+Pay attention:
+To use the radioberry in the standalone mode it is required to do an additonal setup at the RPI.
+
+The release does not contain the wdsp library.
+
+How to build this library see: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR for instructions.
+
+(Learning by doing is one purpose of the project... i think building your own wdsp library gives fun!) 
 
 
+## Emulator mode
 
-The code can be found at : https://github.com/pa3gsb/Radioberry-2.x/tree/master/software/rb-clock
+In this mode a connection to a network is required, preferable a wired one.
 
-## Loading Firmware
+!!!Pay attention a small hw mod is required!!!
 
-The FPGA must be loaded with the firmware. 
+For the emulator mode i still need to make a release.
 
-The program will load the firmware. 
+Detailed technical information can be found at: https://github.com/pa3gsb/Radioberry-2.x/blob/master/fd-firmware/readme.txt
 
-build: make loadFPGA
+.... need to work things out... hope to find time soon!
+code can be found at: https://github.com/pa3gsb/Radioberry-2.x/tree/master/fd-firmware
+In the emulator mode there are 2 modes possible:
 
-Depending on the installed FPGA the call must look like:
+	-) openhpsdr protocol-1 
+	-) openhpsdr network protocol (a.k.a. protocol-2)
 
-run : sudo ./loadFPGA CL016
+For both modes there is only 1 FPGA firmware available (of course one for each Cyclone (CL016 and CL025) variant.)
 
-or 
-
-run : sudo ./loadFPGA CL025
+Use the loadFPGA software and run the c-part of the firmware sudo ./radioberry
 
 
-The code can be found at :  https://github.com/pa3gsb/Radioberry-2.x/tree/master/software/firmwareloader
+	
 
-## GPIO-Monitor
 
-The radio hat does not contain any LEDs for indication purposes. 
-
-A cheaper solution in presented by a monitor program (found at https://github.com/rricharz/pi-gpio-display)
-
-run : ./gpio-monitor
-
-Resulting in following view:
- 
-![Radioberry-2.x](https://github.com/pa3gsb/RadioBerry-2.x/blob/master//docs/gallery/gpio-monitor.PNG)
-
-This view tells the following after loading the firmware:
-
-The fysical pin 32 shows the presence of the 10 MHz clock, blinking per second.
-The fysical pin 16 shows the presence of the DAC/ADC clock, in receive mode blinking per second, 
-in transmit mode blinking twice a second.
