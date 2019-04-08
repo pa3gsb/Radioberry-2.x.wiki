@@ -49,7 +49,7 @@ The table shows the coupling to the radioberry radio card.
 
   <tr>
     <td>10 MHz</td>
-    <td>15</td> 
+    <td>55</td> 
     <td> 4 </td>
     <td>7</td>
     <td>8</td>
