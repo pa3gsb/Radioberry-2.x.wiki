@@ -35,7 +35,7 @@ git clone https://github.com/g0orx/pihpsdr
 
 cd pihpsdr
 
-Removing the comment indicator '#' before the option RADIOBERRY. 
+Open the Makefile file and remove the comment indicator '#' before the option RADIOBERRY. 
 
 If you want to use the RPI IO remove the # indicator before GPIO_INCLUDE=GPIO
 If you want to use the CW option remove the # indicator before LOCALCW_INCLUDE=LOCALCW and GPIO_INCLUDE=GPIO
