@@ -37,7 +37,12 @@ cd pihpsdr
 
 Removing the comment indicator '#' before the option RADIOBERRY. 
 
+If you want to use the RPI IO remove the # indicator before GPIO_INCLUDE=GPIO
 If you want to use the CW option remove the # indicator before LOCALCW_INCLUDE=LOCALCW and GPIO_INCLUDE=GPIO
+
+For building the executable, please run :
+- make clean
+- make 
 
 ## Setup
 Hereby an overview of the GPIO settings:
