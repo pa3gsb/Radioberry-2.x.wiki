@@ -57,7 +57,7 @@ In the emulator mode there are 2 modes possible:
 	-) openhpsdr protocol-1 
 	-) openhpsdr network protocol (a.k.a. protocol-2) (not part of the release)
 
-For both modes there is only 1 FPGA firmware available (of course one for each Cyclone (CL016 and CL025) variant.)
+For both protocols there is only 1 FPGA firmware available (of course one for each Cyclone (CL016 and CL025) variant.)
 
 Use the loadFPGA software and run the c-part of the firmware sudo ./radioberry
 
