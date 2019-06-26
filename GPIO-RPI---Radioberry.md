@@ -4,6 +4,8 @@
 
 The table shows the coupling to the radioberry radio card.
 
+This is the situation for the standalone configuration. In the emulator mode please do not use the GPIO pins.
+
 <table style="width:100%">
 
   <tr>
