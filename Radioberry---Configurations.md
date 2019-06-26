@@ -48,8 +48,6 @@ In this mode a connection to a network is required, preferable a wired one.
 
 !!!Pay attention a small hw mod is required!!!
 
-For the emulator mode i still need to make a release.
-
 Detailed technical information can be found at: https://github.com/pa3gsb/Radioberry-2.x/blob/master/fd-firmware/readme.txt
 
 .... need to work things out... hope to find time soon!
@@ -57,7 +55,7 @@ code can be found at: https://github.com/pa3gsb/Radioberry-2.x/tree/master/fd-fi
 In the emulator mode there are 2 modes possible:
 
 	-) openhpsdr protocol-1 
-	-) openhpsdr network protocol (a.k.a. protocol-2)
+	-) openhpsdr network protocol (a.k.a. protocol-2) (not part of the release)
 
 For both modes there is only 1 FPGA firmware available (of course one for each Cyclone (CL016 and CL025) variant.)
 
