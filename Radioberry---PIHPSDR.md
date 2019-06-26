@@ -1,4 +1,4 @@
-### ## This page is only applicable when you are willing to run in standalone mode.
+### This page is only applicable when you are willing to run in standalone mode.
 
 # PIHPSDR 
 
