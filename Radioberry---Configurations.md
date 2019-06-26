@@ -19,8 +19,6 @@ But of course there were request to make the radioberry supporting protocol 1 an
 ## Seperate Setup per type of configuration
 This means that there is seperate gateware and firmware program per radioberry configuration available. 
 
-((( i will make a release including these 2 configuration options ))))
-
 ## Standalone
 
 For the radioberry there are two preferable SDR programs available:
@@ -28,16 +26,11 @@ For the radioberry there are two preferable SDR programs available:
 		-) pihpsdr by John Melton, G0ORX.
 		-) Quisk by Jim Ahlstrom, N2ADR
 
-For the standalone mode, using pihpsdr a release is created.
-The release can be found at : https://github.com/pa3gsb/Radioberry-2.x/releases/tag/2018.10.0
+
+A release can be found at : https://github.com/pa3gsb/Radioberry-2.x/releases
 
 Follow the instructions as given for the release!
 
-Running your rpi connected to the internet you can use in a command window the following command to retrieve the archive:
-
-	wget https://github.com/pa3gsb/Radioberry-2.x/releases/download/2018.10.0/release_2018.10.0.tar
-	
-(Example for getting the standalone 2018.10.0 release)
 
 Pay attention:
 To use the radioberry in the standalone mode it is required to do an additonal setup at the RPI.
