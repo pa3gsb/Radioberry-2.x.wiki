@@ -1,5 +1,7 @@
 # PIHPSDR 
 
+This page is only applicable when you are willing to run in standalone mode.
+
 ## Building WDSP
 
 To setup the excellent pihpsdr software, follow the instructions which can be found at: https://github.com/g0orx/pihpsdr/blob/master/release/documentation/pihpsdr-build.pdf 
