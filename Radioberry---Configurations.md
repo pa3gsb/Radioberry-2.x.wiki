@@ -11,8 +11,10 @@ Pay attention when switching from configuration; that the right IO connections a
 
 ## Explaining these 2 types of configuration
 
-The radioberry was initially designed to use as a standalone radio. Using the WIFI or Ethernet connection for other data than radio high load of IQ data samples. Keeping the CPU processors load as low as possible, therefore we are using the SPI interface. Further more making as many GPIO ports available as possible to make a standalone radio. Also with the idea that if you are using the ethernet port for supporting the IQ data you could better use a Hermes Lite 2 radio type of radio.<br/>
+The radioberry was initially designed to use as a standalone radio. Using the WIFI or Ethernet connection for other data than radio high load of IQ data samples. Keeping the CPU processors load as low as possible, therefore we are using the SPI interface. Further more making as many GPIO ports available as possible to make a standalone radio. Also with the idea that if you are using the ethernet port for supporting the IQ data you could better use a Hermes Lite 2 radio type of radio.<br/><br/>
 But of course there were request to make the radioberry supporting protocol 1 and protocol 2 for external SDR programs, meaning sending the IQ sample data over the ethernet module of the attached rpi. The radio operator is using a seperate computer to do the DSP processing, doing the heavy work. This makes it possible to increase the load of the CPU usage for reading the data from the GPIO ports by the emulator program. 
+
+
 
 ## Standalone
 
