@@ -5,6 +5,9 @@ In and Output uses the Connector CN301.
 
 Take care, signals are not buffered and are directly connected to the FPGA.
 
+NOTE: This connection diagram is only valid for the standalone version.
+As present in the latest release: https://github.com/pa3gsb/Radioberry-2.x/releases
+
 
 ## Pin connections
 <table style="width:100%">
