@@ -1,0 +1,48 @@
+==========================================
+Openwebrx for Radioberry.
+==========================================
+
+Hereby a short description on how to make it work:
+
+The installation is based on docker. You need to work with the radioberry device driver.
+
+Install docker:
+
+::
+
+	curl -sSL https://get.docker.com | sh
+
+When running from the image you need to stop the radioberry firmware:
+
+::
+
+	sudo systemctl stop radioberry
+
+::
+
+	docker volume create openwebrx-config
+	sudo docker run --device /dev/radioberry -p 8073:8073 --tmpfs=/tmp/openwebrx -v openwebrx-config:/etc/openwebrx jketterl/openwebrx-radioberry:latest-armv7l
+
+
+When using docker, the config will be stored inside a docker volume, so in order to edit the config you will need to find out the filesystem path that is used by docker 
+
+(The usual location is /var/lib/docker/volumes/openwebrx-config/_data/):
+
+::
+
+	su
+	docker volume inspect openwebrx-config|grep Mountpoint
+	vi config_webrx.py
+
+
+example config:
+
+https://github.com/jketterl/openwebrx/wiki/Sample-configuration-Radioberry
+
+
+After changing the openwebrx config restart.
+
+::
+
+	sudo docker container ls
+	sudo docker stop <uuid>
