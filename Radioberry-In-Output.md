@@ -1,6 +1,9 @@
 
 # Radioberry In and Output
 
+
+RPI4 NEED TO UPDATE THIS PAGE
+
 In and Output uses the Connector CN301.
 
 Take care, signals are not buffered and are directly connected to the FPGA.

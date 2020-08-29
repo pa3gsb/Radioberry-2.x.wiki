@@ -1,66 +1,19 @@
-# Radioberry configurations
+# Radioberry configuration
 
-In principal there are 2 types of configurations for the Radioberry available:
-
-		-) Standalone
-		-) Emulator 
-
-The configuration of your choice will do influence the use of the GPIO J8 expansion port of the RPI 
-and the radioberry IO.
-Pay attention when switching from configuration; that the right IO connections are made.
-
-## Explaining these 2 types of configuration
-
-The radioberry was initially designed to use as a standalone radio. Using the WIFI or Ethernet connection for other data than radio high load of IQ data samples. Keeping the CPU processors load as low as possible, therefore we are using the SPI interface. Further more making as many GPIO ports available as possible to make a standalone radio. Also with the idea that if you are using the ethernet port for supporting the IQ data you could better use a Hermes Lite 2 radio type of radio.<br/>This configuration mode is working in a half duplex setup. Supporting 1 rx and 1 tx option.
-<br/><br/>
-But of course there were request to make the radioberry supporting protocol 1 and protocol 2 for external SDR programs, meaning sending the IQ sample data over the ethernet module of the attached rpi. The radio operator is using a seperate computer to do the DSP processing, doing the heavy work. This makes it possible to increase the load of the CPU usage for reading the data from the GPIO ports by the emulator program. That is why there are less pins available on the GPIO rpi header.<br/>This configuration mode is working in a full duplex setup.  Supporting 2 rx slices and 1 tx option.
+The radioberry running on a RPI4 
 
 
-## Seperate Setup per type of configuration
-This means that there is seperate gateware and firmware program per radioberry configuration available. 
+I have created a simpel shell script for installing the radioberry software.
 
-## Standalone
+See the release information page https://github.com/pa3gsb/Radioberry-2.x/releases
 
-For the radioberry there are two preferable SDR programs available:
-
-		-) pihpsdr by John Melton, G0ORX.
-		-) Quisk by Jim Ahlstrom, N2ADR
+Look for the information and instructions for running the radioberry_install.sh command.
 
 
-A release can be found at : https://github.com/pa3gsb/Radioberry-2.x/releases
-
-Follow the instructions as given for the release!
+Having setup the radioberry software you are able by running a SDR program on a seperate computer.
 
 
-Pay attention:
-To use the radioberry in the standalone mode it is required to do an additonal setup at the RPI.
-
-The release does not contain the wdsp library.
-
-How to build this library see: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR for instructions.
-
-(Learning by doing is one purpose of the project... i think building your own wdsp library gives fun!) 
-
-
-## Emulator mode
-
-In this mode a connection to a network is required, preferable a wired one.
-
-!!!Pay attention a small hw mod is required!!!
-
-Detailed technical information can be found at: https://github.com/pa3gsb/Radioberry-2.x/blob/master/fd-firmware/readme.txt
-
-.... need to work things out... hope to find time soon!
-code can be found at: https://github.com/pa3gsb/Radioberry-2.x/tree/master/fd-firmware
-In the emulator mode there are 2 modes possible:
-
-	-) openhpsdr protocol-1 
-	-) openhpsdr network protocol (a.k.a. protocol-2) (not part of the release)
-
-For both protocols there is only 1 FPGA firmware available (of course one for each Cyclone (CL016 and CL025) variant.)
-
-Use the loadFPGA software and run the c-part of the firmware sudo ./radioberry
-
+Do you like to run pihpsdr see https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR for instructions.
 
 	
 

@@ -22,7 +22,7 @@ The radioberry consists of 2 components:
 * raspberry pi 
 * radioberry card (raspberry hat)
 
-The rapsberry pi runs the raspbian Operating System.
+The rapsberry pi runs the Raspberry Pi Operating System (previously called Raspbian).
 
 See [GitHub](https://github.com/pa3gsb/RadioBerry-2.x) for all open source hardware, firmware and software.
 

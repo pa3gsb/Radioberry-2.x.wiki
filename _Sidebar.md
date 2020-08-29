@@ -1,8 +1,8 @@
 # Radioberry
 * [Home][home]
 * [Raspberry PI][raspberrypi]
-* [Radioberry configurations][radioberry]
-* [Building WDSP and PIHPSDR][pihpsdr]
+* [Radioberry configuration][radioberry]
+* [Installing WDSP and PIHPSDR][pihpsdr]
 * [GPIO - Radioberry][gpio]
 * [Radioberry IO][rbio]
 * [piHPSDR - CW][rbcw]
