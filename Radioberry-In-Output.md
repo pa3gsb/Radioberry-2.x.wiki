@@ -38,30 +38,30 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td>logic high if  frequency  > 20000000</td>
+    <td></td>
     <td>142</td>
     <td>5</td>
     <td>6</td>
     <td>141</td>
-    <td>logic high if  frequency  > 16500000</td>
+    <td></td>
   </tr>
 
   <tr>
-    <td>logic high if  frequency  > 8000000</td>
+    <td></td>
     <td>137</td>
     <td>7</td>
     <td>8</td>
     <td>136</td>
-    <td>logic high if  frequency  > 5000000</td>
+    <td></td>
   </tr>
 
   <tr>
-    <td>logic high if  frequency  > 2500000</td>
+    <td></td>
     <td>135</td>
     <td>9</td>
     <td>10</td>
     <td>133</td>
-    <td>logic high for all other frequencues</td>
+    <td></td>
   </tr>
 
   <tr>
@@ -83,12 +83,12 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td>not used yet</td>
+    <td></td>
     <td>119</td>
     <td>15</td>
     <td>16</td>
     <td>115</td>
-    <td>not used yet</td>
+    <td></td>
   </tr>
 
   <tr>
