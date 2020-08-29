@@ -3,7 +3,7 @@
 The radioberry running on a RPI4 
 
 
-I have created a simpel shell script for installing the radioberry software.
+I have created a shell script for installing the radioberry software.
 
 See the release information page https://github.com/pa3gsb/Radioberry-2.x/releases
 
