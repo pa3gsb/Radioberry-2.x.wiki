@@ -52,3 +52,11 @@ After changing the openwebrx config restart.
 
 	sudo docker container ls
 	sudo docker stop <uuid>
+
+
+To update your version of openwebsdr you can use the following command:
+::
+
+       docker pull jketterl/openwebrx-radioberry:latest
+
+Hereby a link to the docker hub: https://hub.docker.com/r/jketterl/openwebrx
