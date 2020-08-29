@@ -65,12 +65,12 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td>not used yet</td>
+    <td></td>
     <td>132</td>
     <td>11</td>
     <td>12</td>
     <td>125</td>
-    <td>not used yet</td>
+    <td></td>
   </tr>
 
   <tr>
@@ -113,7 +113,10 @@ Take care, signals are not buffered and are directly connected to the FPGA.
 
 ## Remarks
 
-For bandfilter switching iam thinking of an i2c based solution..... 
+There are 2 filter boards , controlled via i2c, supported:
+
+1. Alex board using address  0x21  ; PCA9555 i2c chip
+2. Generic filter board by VA2SAJ using address 0x20 ; Arduino filter board interface switcher address for VA2SAJ Generic Filter Switching Board
 
 Pin 9 and 10 ; reqular IO or adding LVDS if termination is required place R306
 But for now use for bandfilter.
