@@ -8,9 +8,6 @@ In and Output uses the Connector CN301.
 
 Take care, signals are not buffered and are directly connected to the FPGA.
 
-NOTE: This connection diagram is only valid for the standalone version.
-As present in the latest release: https://github.com/pa3gsb/Radioberry-2.x/releases
-
 
 ## Pin connections
 <table style="width:100%">
@@ -37,7 +34,7 @@ As present in the latest release: https://github.com/pa3gsb/Radioberry-2.x/relea
     <td>3</td>
     <td>4</td>
     <td>143</td>
-    <td>logic high if  frequency > 24000000</td>
+    <td></td>
   </tr>
 
   <tr>
