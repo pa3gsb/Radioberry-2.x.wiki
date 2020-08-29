@@ -12,8 +12,14 @@ Install docker:
 
 	curl -sSL https://get.docker.com | sh
 
-When running from the image you need to stop the radioberry firmware:
 
+Check if radioberry firmware is started? You can check this with the following command:
+::
+
+        sudo systemctl status radioberry
+
+
+if radioberry firmware is started you can close it with the following command:
 ::
 
 	sudo systemctl stop radioberry
