@@ -111,5 +111,6 @@ Having setup the radioberry software you are able to run an SDR program on a dif
 It is also possible to run the SDR software like pihpsdr at your RPI. 
 
 To make it easy there is a pihpsdr_install script. This will install the DSP library WDSP and pihpsdr on to your RPI.
+https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR
 
 Start by clicking on the desktop image will start your radio.
