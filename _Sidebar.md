@@ -6,7 +6,7 @@
 * [Installing WDSP and PIHPSDR][pihpsdr]
 * [GPIO - Radioberry][gpio]
 * [Radioberry IO][rbio]
-* [performance][perf]
+* [Performance][perf]
 * [Openwebrx][owrx]
 * [piHPSDR - CW][rbcw]
 * [Hints][ideas]
