@@ -43,7 +43,7 @@ When using docker, the config will be stored inside a docker volume, so in order
 
 example config:
 
-https://github.com/jketterl/openwebrx/wiki/Sample-configuration-Radioberry
+https://github.com/jketterl/openwebrx/wiki/Radioberry-device-notes
 
 
 After changing the openwebrx config restart.
