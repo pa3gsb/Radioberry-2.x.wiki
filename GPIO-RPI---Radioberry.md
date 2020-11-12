@@ -79,7 +79,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
     <td>12</td>
     <td>18</td>
     <td>33</td> 
-    <td>key_dot_rpi</td>
+    <td>pi_tx_data[1]</td>
   </tr>
 
   <tr>
@@ -101,7 +101,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
     <td>16</td>
     <td>23</td>
     <td>39</td> 
-    <td>rb_info_2</td>
+    <td>FREE</td>
   </tr>
 
   <tr>
