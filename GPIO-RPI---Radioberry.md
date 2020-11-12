@@ -189,7 +189,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
     <td>32</td>
     <td>12</td>
     <td>49</td> 
-    <td>rb_info_1</td>
+    <td>pi_tx_data[0]</td>
   </tr>
 
  <tr>
