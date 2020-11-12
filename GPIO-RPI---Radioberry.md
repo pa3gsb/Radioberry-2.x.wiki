@@ -50,7 +50,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
   </tr>
 
   <tr>
-    <td>10 MHz</td>
+    <td>pi_tx_clk</td>
     <td>55</td> 
     <td> 4 </td>
     <td>7</td>
@@ -72,7 +72,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
   </tr>
 
   <tr>
-    <td>cwPTT_Alert</td>
+    <td>pi_tx_data[3]</td>
     <td>113</td> 
     <td>17</td>
     <td>11</td>
@@ -171,7 +171,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
   </tr>
 
   <tr>
-    <td>NOT USED YET</td>
+    <td>pi_tx_data[2]</td>
     <td>32</td> 
     <td>5</td>
     <td>29</td>
@@ -182,7 +182,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
   </tr>
 
  <tr>
-    <td>GPCLK2</td>
+    <td>pi_rx_clk</td>
     <td>54</td> 
     <td>6</td>
     <td>31</td>
@@ -193,7 +193,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
   </tr>
 
  <tr>
-    <td>DATA[0] and rx1_samples</td>
+    <td>DATA[0] and FREE</td>
     <td>13</td> 
     <td>13</td>
     <td>33</td>
@@ -204,14 +204,14 @@ This is the situation for the standalone configuration. In the emulator mode ple
   </tr>
 
  <tr>
-    <td>key_dash_rpi</td>
+    <td>pi_rx_data[2]</td>
     <td>44</td> 
     <td>19</td>
     <td>35</td>
     <td>36</td>
     <td>16</td>
     <td>46</td> 
-    <td>rx2_samples</td>
+    <td>pi_rx_data[3]</td>
   </tr>
 
  <tr>
@@ -222,7 +222,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
     <td>38</td>
     <td>20</td>
     <td>43</td> 
-    <td>txFIFOFull</td>
+    <td> pi_rx_data[1]</td>
   </tr>
 
  <tr>
@@ -233,7 +233,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
     <td>40</td>
     <td>21</td>
     <td>42</td> 
-    <td>ptt_in</td>
+    <td>pi_rx_data[0]</td>
   </tr>
 
 </table>
