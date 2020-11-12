@@ -134,7 +134,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
     <td>22</td>
     <td>25</td>
     <td>31</td> 
-    <td>pistrobe used for test</td>
+    <td>pi_rx_samples</td>
   </tr>
 
   <tr>
