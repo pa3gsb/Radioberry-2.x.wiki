@@ -2,7 +2,7 @@
 
 ## piHPSDR local CW mode
 
-Connect your keyer to the CN301 radioberry IO connector, the latest gateware (72.2) does now support the local
+Connect your keyer to the CN301 radioberry IO connector, the latest gateware (72.2) does now support this local cw option.
  
 Important is to build the piHPSDR program, by selecting the following options in the Makefile:
 * localcw
