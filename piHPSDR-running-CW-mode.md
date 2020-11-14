@@ -12,7 +12,7 @@ Start piHPSDR and execute the following setup:
 
 [[images/cw-pihpsdr-config.JPG]]
 
-
+For details about keyer connection : https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-In-Output.
 
 
 
