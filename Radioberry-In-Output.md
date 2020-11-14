@@ -38,12 +38,12 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td></td>
+    <td>RPI-Keyer-dash (pihpsdr)</td>
     <td>142</td>
     <td>5</td>
     <td>6</td>
     <td>141</td>
-    <td></td>
+    <td>RPI-Keyer-dot (pihpsdr)</td>
   </tr>
 
   <tr>
