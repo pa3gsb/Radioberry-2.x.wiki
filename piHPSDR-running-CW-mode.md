@@ -1,18 +1,16 @@
 # Radioberry running piHPSDR in CW-Mode
 
+## piHPSDR local CW mode
 
-<Need to update this page>
+Connect your keyer to the CN301 radioberry IO connector, the latest gateware (72.2) does now support the local
+ 
+Important is to build the piHPSDR program, by selecting the following options in the Makefile:
+* localcw
+* gpio
 
-P-1 does not support the transfer of the sidetone, speed and other pihpsdr cw setup parameters. Meaning that the CW is implemented in piHPSDR. 
+Start piHPSDR and execute the following setup:
 
-
-Compiling or building piHPSDR, using the make command you need to uncheck the option in the Makefile:
-localcw
-gpio
-
-## piHPSDR setup
-
-[[images/cw-menu.JPG]]
+[[images/cw-pihpsdr-config.JPG]]
 
 
 
