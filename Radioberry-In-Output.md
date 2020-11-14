@@ -71,12 +71,12 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td>KEY_DASH</td>
+    <td>push-to-talk</td>
     <td>121</td>
     <td>13</td>
     <td>14</td>
     <td>120</td>
-    <td>KEY_DOT</td>
+    <td>key input</td>
   </tr>
 
   <tr>
