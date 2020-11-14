@@ -101,7 +101,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
     <td>16</td>
     <td>23</td>
     <td>39</td> 
-    <td>FREE</td>
+    <td>keyer CWL</td>
   </tr>
 
   <tr>
@@ -193,7 +193,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
   </tr>
 
  <tr>
-    <td>DATA[0] and FREE</td>
+    <td>DATA[0] and keyer CWR</td>
     <td>13</td> 
     <td>13</td>
     <td>33</td>
