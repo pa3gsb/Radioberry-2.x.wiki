@@ -1,9 +1,6 @@
 
 # Radioberry In and Output
 
-
-RPI4 NEED TO UPDATE THIS PAGE
-
 In and Output uses the Connector CN301.
 
 Take care, signals are not buffered and are directly connected to the FPGA.
@@ -112,6 +109,8 @@ Take care, signals are not buffered and are directly connected to the FPGA.
 </table>
 
 ## Remarks
+
+The key connections are using a weak pull up of the FPGA; as said be carefull... direct connection with FPGA.
 
 There are 2 filter boards , controlled via i2c, supported:
 
