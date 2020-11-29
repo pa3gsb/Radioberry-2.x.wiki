@@ -103,7 +103,7 @@ So all the options must be followed in the sequence mentioned; when installing f
 Having setup the radioberry software you are able by running a SDR program on a seperate computer.
 
 
-##Check
+## Check
 
 ===========================================================================
 **_$ sudo modinfo radioberry_**
