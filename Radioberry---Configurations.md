@@ -140,7 +140,7 @@ All components will provide the version information!
 
 
 
-**pi@raspberrypi:~ $ sudo radioberry**
+**$ sudo radioberry**
 
 
 `====================================================================`
@@ -162,7 +162,7 @@ All components will provide the version information!
 
 `====================================================================`
 
-`**Radioberry gateware version 72-3.**`
+`Radioberry gateware version 72-3.`
 
 `Radioberry firmware initialisation succesfully executed.`
 
