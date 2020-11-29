@@ -126,6 +126,8 @@ vermagic:       5.4.51-v7l+ SMP mod_unload modversions ARMv7 p2v8
 
 **_pi@raspberrypi:~ $ sudo radioberry_**
 
+::
+
 ====================================================================
 ====================================================================
 			Radioberry V2.0  RPI-4 version
@@ -147,7 +149,6 @@ No alex or generic filters interface board connected to radioberry
 Radioberry, Starting packet rx part. 
 Radioberry, Starting packet control part. 
 Radioberry, Starting packet tx part. 
-
 ===========================================================================
 
 
