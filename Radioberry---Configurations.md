@@ -105,8 +105,8 @@ Having setup the radioberry software you are able by running a SDR program on a 
 
 ## Check
 
-===========================================================================
 **_$ sudo modinfo radioberry_**
+
 filename:       /lib/modules/5.4.51-v7l+/kernel/drivers/sdr/radioberry.ko
 **version:        0.7**
 license:        GPL
@@ -119,10 +119,10 @@ depends:
 name:           radioberry
 vermagic:       5.4.51-v7l+ SMP mod_unload modversions ARMv7 p2v8 
 
-===========================================================================
+
 **_$ sudo systemctl stop radioberry_**
 
-===========================================================================
+
 
 **_pi@raspberrypi:~ $ sudo radioberry_**
 
