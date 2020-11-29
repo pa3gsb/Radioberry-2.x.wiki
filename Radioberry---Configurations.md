@@ -152,7 +152,7 @@ All components will provide the version information!
 
 	`Supports 4 receivers and 1 transmitter.`
 
-	`**Build version: rpi-4-2020-11-29**`
+	`Build version: rpi-4-2020-11-29`
 
 	`Have fune Johan PA3GSB`
 
