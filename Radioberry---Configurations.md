@@ -103,6 +103,54 @@ So all the options must be followed in the sequence mentioned; when installing f
 Having setup the radioberry software you are able by running a SDR program on a seperate computer.
 
 
+##Check
+
+===========================================================================
+**_$ sudo modinfo radioberry_**
+filename:       /lib/modules/5.4.51-v7l+/kernel/drivers/sdr/radioberry.ko
+**version:        0.7**
+license:        GPL
+description:    Radioberry SDR device driver. (rpi-4)
+author:         Johan Maas - pa3gsb@gmail.com
+srcversion:     753F1653130B45CCCC5FE2A
+alias:          of:N*T*Csdr,radioberryC*
+alias:          of:N*T*Csdr,radioberry
+depends:        
+name:           radioberry
+vermagic:       5.4.51-v7l+ SMP mod_unload modversions ARMv7 p2v8 
+
+===========================================================================
+**_$ sudo systemctl stop radioberry_**
+
+===========================================================================
+
+**_pi@raspberrypi:~ $ sudo radioberry_**
+
+====================================================================
+====================================================================
+			Radioberry V2.0  RPI-4 version
+
+
+	Supports 4 receivers and 1 transmitter.
+
+	**Build version: rpi-4-2020-11-29**
+
+	Have fune Johan PA3GSB
+
+
+	Report bugs to <pa3gsb@gmail.com>.
+====================================================================
+====================================================================
+**Radioberry gateware version 72-3.**
+Radioberry firmware initialisation succesfully executed.
+No alex or generic filters interface board connected to radioberry
+Radioberry, Starting packet rx part. 
+Radioberry, Starting packet control part. 
+Radioberry, Starting packet tx part. 
+
+===========================================================================
+
+
 ## Next
 Do you like to run pihpsdr see https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR for instructions.
 
