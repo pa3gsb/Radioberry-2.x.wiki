@@ -100,7 +100,7 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   <tr>
     <td>Ground</td>
     <td>-</td>
-    <td>15</td>
+    <td>19</td>
     <td>20</td>
     <td>-</td>
     <td>Ground</td>
@@ -118,7 +118,6 @@ There are 2 filter boards , controlled via i2c, supported:
 2. Generic filter board by VA2SAJ using address 0x20 ; Arduino filter board interface switcher address for VA2SAJ Generic Filter Switching Board
 
 Pin 9 and 10 ; reqular IO or adding LVDS if termination is required place R306
-But for now use for bandfilter.
 
 Pin 11 and 12; reqular IO or adding LVDS if termination is required place R305
 
