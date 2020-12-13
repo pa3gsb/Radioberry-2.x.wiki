@@ -71,7 +71,7 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td>push-to-talk</td>
+    <td>push-to-talk (in)</td>
     <td>121</td>
     <td>13</td>
     <td>14</td>
