@@ -44,7 +44,7 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td></td>
+    <td>no use</td>
     <td>137</td>
     <td>7</td>
     <td>8</td>
