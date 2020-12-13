@@ -31,7 +31,7 @@ Take care, signals are not buffered and are directly connected to the FPGA.
     <td>3</td>
     <td>4</td>
     <td>143</td>
-    <td></td>
+    <td>no use</td>
   </tr>
 
   <tr>
@@ -49,25 +49,25 @@ Take care, signals are not buffered and are directly connected to the FPGA.
     <td>7</td>
     <td>8</td>
     <td>136</td>
-    <td></td>
+    <td>no use</td>
   </tr>
 
   <tr>
-    <td></td>
+    <td>no use</td>
     <td>135</td>
     <td>9</td>
     <td>10</td>
     <td>133</td>
-    <td></td>
+    <td>no use</td>
   </tr>
 
   <tr>
-    <td></td>
+    <td>no use</td>
     <td>132</td>
     <td>11</td>
     <td>12</td>
     <td>125</td>
-    <td></td>
+    <td>no use</td>
   </tr>
 
   <tr>
@@ -80,12 +80,12 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td></td>
+    <td>no use</td>
     <td>119</td>
     <td>15</td>
     <td>16</td>
     <td>115</td>
-    <td></td>
+    <td>no use</td>
   </tr>
 
   <tr>
