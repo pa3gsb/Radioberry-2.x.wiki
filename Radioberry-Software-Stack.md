@@ -1,2 +1,3 @@
-[[images/rb_softw_stack.PNG]]
+[[images/rb_softw_stack.png]]
+
 
