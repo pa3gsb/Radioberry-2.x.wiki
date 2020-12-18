@@ -1,6 +1,7 @@
 # Radioberry
 * [Home][home]
 * [Radioberry Overview][overview]
+* [Radioberry Software Stack][softwarestack]
 * [Raspberry PI][raspberrypi]
 * [Radioberry configuration][radioberry]
 * [Installing WDSP and PIHPSDR][pihpsdr]
@@ -13,6 +14,7 @@
 
 [home]: https://github.com/pa3gsb/Radioberry-2.x/wiki
 [overview]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Overview
+[softwarestack]:https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-Software-stack
 [raspberrypi]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Raspberry-PI-Setup
 [radioberry]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---Configurations
 [pihpsdr]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR
