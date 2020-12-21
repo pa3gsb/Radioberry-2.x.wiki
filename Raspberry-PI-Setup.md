@@ -20,7 +20,7 @@ Connect to a network and boot the RPI.
 
 After installing the following configuration must take place:
 [[images/rpi-config-select.jpg]]
-### RPI Config :   check SSH, VNC, SPI and I2C
+### RPI Config :   check SSH, VNC, I2C and uncheck SPI!
 [[images/rpi-config.JPG]]
 
 ### FTP Server
