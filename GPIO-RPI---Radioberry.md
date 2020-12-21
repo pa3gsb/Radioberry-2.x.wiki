@@ -156,7 +156,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
     <td>26</td>
     <td>7</td>
     <td>50</td> 
-    <td>CE1</td>
+    <td>pi_tx_samples</td>
   </tr>
 
   <tr>
