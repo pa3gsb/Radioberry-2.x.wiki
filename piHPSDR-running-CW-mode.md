@@ -31,6 +31,8 @@ The controller boards mentioned by Christoph are supported; follow his informati
 
 I am using a arduino pro micro board and did a modification for the board.
 
+https://github.com/pa3gsb/Radioberry-2.x/tree/master/SBC/rpi-4/utility/midi getting the sketch compile and upload it into your arduino.
+
 midi.props
 
 `DEVICE=Arduino Micro` <br/>
