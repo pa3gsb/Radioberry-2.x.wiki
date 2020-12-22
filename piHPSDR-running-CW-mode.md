@@ -18,8 +18,7 @@ Christoph DL1YCF made it possible to work CW using a microcontroller: http://dl1
 
 Before building uncheck the following entries in the Makefile:
 
-LOCALCW_INCLUDE=LOCALCW
-
+LOCALCW_INCLUDE=LOCALCW <br/>
 MIDI_INCLUDE=MIDI
 
 (i will add this also in the pihpsdr installer....)
@@ -34,8 +33,8 @@ I am using a arduino pro micro board and did a modification for the board.
 
 midi.props
 
-DEVICE=Arduino Micro
-KEY=32 CHAN=5 ACTION=CWL ONOFF
-KEY=33 CHAN=5 ACTION=CWR ONOFF
-KEY=34 CHAN=5 ACTION=NONE
+`DEVICE=Arduino Micro` <br/>
+`KEY=32 CHAN=5 ACTION=CWL ONOFF` <br/>
+`KEY=33 CHAN=5 ACTION=CWR ONOFF` <br/>
+`KEY=34 CHAN=5 ACTION=NONE`
 
