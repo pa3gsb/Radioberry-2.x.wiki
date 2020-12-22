@@ -19,6 +19,7 @@ Christoph DL1YCF made it possible to work CW using a microcontroller: http://dl1
 Before building uncheck the following entries in the Makefile:
 
 LOCALCW_INCLUDE=LOCALCW
+
 MIDI_INCLUDE=MIDI
 
 (i will add this also in the pihpsdr installer....)
