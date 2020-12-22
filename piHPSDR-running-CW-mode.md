@@ -29,7 +29,7 @@ If you are using it for CW but nothing happens, check the CW menu: „CW handled
 
 The controller boards mentioned by Christoph are supported; follow his information.
 
-I am using a arduino pro micro board and did a modification for the board.
+I am using a arduino pro micro board and did a software modification to make it work for the micro board.
 
 https://github.com/pa3gsb/Radioberry-2.x/tree/master/SBC/rpi-4/utility/midi getting the sketch compile and upload it into your arduino.
 
