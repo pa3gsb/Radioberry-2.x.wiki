@@ -2,9 +2,10 @@
 
 ## piHPSDR local CW mode using IO
 
-Connect your keyer to the CN301 radioberry IO connector, from gateware (72.2) and newer does now support this local cw option.
- 
-During the installation of pihpsdr ; choose the selection local CW.
+Connect your keyer to the CN301 radioberry IO connector, from gateware (72.2) and newer does now support this local cw option, this
+option actual select the Makefile options :  GPIO and LOCALCW .
+
+During the installation of pihpsdr ; choose the selection local CW using the pihpsdr_install.sh script, present in the release.
 
 Start piHPSDR and execute the following setup:
 
