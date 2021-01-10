@@ -66,7 +66,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
     <td> - </td>
     <td>9</td>
     <td>10</td>
-    <td> - </td>
+    <td> 15 </td>
     <td> - </td> 
     <td> No use</td>
   </tr>
