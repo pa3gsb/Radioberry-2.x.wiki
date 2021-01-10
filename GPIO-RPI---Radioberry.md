@@ -40,7 +40,7 @@ This is the situation for the standalone configuration. In the emulator mode ple
   </tr>
   <tr>
     <td>i2c-SCL</td>
-    <td>1</td> 
+    <td></td> 
     <td> 3 </td>
     <td>5</td>
     <td>6</td>
