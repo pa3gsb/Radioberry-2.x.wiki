@@ -8,6 +8,7 @@
 * [GPIO - Radioberry][gpio]
 * [Radioberry IO][rbio]
 * [Radioberry amplifier][preamp]
+* [Radioberry registration][reg]
 * [Performance][perf]
 * [Openwebrx][owrx]
 * [piHPSDR - CW][rbcw]
@@ -22,6 +23,7 @@
 [gpio]: https://github.com/pa3gsb/Radioberry-2.x/wiki/GPIO-RPI---Radioberry
 [rbio]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-In-Output
 [preamp]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-preamp
+[reg]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-Registration
 [perf]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-performance
 [owrx]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Openwebrx---radioberry
 [rbcw]: https://github.com/pa3gsb/Radioberry-2.x/wiki/piHPSDR-running-CW-mode
