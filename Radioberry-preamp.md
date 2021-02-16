@@ -69,7 +69,7 @@ The pin 8 is the push-to-talk input. Ground it to put the radio into transmit mo
 Ground pin 6 will put the radio into transmit mode and generate a CW signal. 
 
 **TR out** <br/>
-This is an "open collector" style output to turn on an external power amplifier for transmit. The pin 10 is pulled low during transmit. An external PA should pullup the center pin with a resistor. The pin may be pulled up to 28V. Power should not exceed 1W, and should most often be much less than this. For example, don't exceed 80mA at 12V, so minimum pullup resistor of 150 Ohms. Typical pullup resistors will be in the 1K to 10K range.
+This is an "open collector" style output to turn on an external power amplifier for transmit. The pin 10 is pulled low during transmit. An external PA should pullup pin 10 with a resistor. The pin may be pulled up to 28V. Power should not exceed 1W, and should most often be much less than this. For example, don't exceed 80mA at 12V, so minimum pullup resistor of 150 Ohms. Typical pullup resistors will be in the 1K to 10K range.
 
 
 
