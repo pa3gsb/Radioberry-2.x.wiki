@@ -43,14 +43,14 @@ External connections:
     <td>GND</td>
     <td>5</td>
     <td>6</td>
-    <td>DASH in</td>
+    <td>Key in</td>
   </tr>
 
   <tr>
     <td>GND</td>
     <td>7</td>
     <td>8</td>
-    <td>Key in</td>
+    <td>PTT in</td>
   </tr>
 
   <tr>
@@ -60,6 +60,18 @@ External connections:
     <td>TR out</td>
   </tr>
 </table>
+
+**DOT/DASH** <br/>
+When running pihpsdr with local CW enabled you are able to connect your keyer inputs to pin 2 and pin 4.
+
+**PTT in and Key in** <br/>
+The pin 8 is the push-to-talk input. Ground it to put the radio into transmit mode. 
+Ground pin 6 will put the radio into transmit mode and generate a CW signal. 
+
+**TR out** <br/>
+This is an "open collector" style output to turn on an external power amplifier for transmit. The pin 10 is pulled low during transmit. An external PA should pullup the center pin with a resistor. The pin may be pulled up to 28V. Power should not exceed 1W, and should most often be much less than this. For example, don't exceed 80mA at 12V, so minimum pullup resistor of 150 Ohms. Typical pullup resistors will be in the 1K to 10K range.
+
+
 
 RX/TX Switching is done using a relais.
 
