@@ -26,12 +26,12 @@ Take care, signals are not buffered and are directly connected to the FPGA.
     <td>3V3</td>
   </tr>
   <tr>
-    <td>ptt_out</td>
+    <td>ptt_out / preamp exttr</td>
     <td>144</td>
     <td>3</td>
     <td>4</td>
     <td>143</td>
-    <td>no use</td>
+    <td>preamp inttr</td>
   </tr>
 
   <tr>
@@ -44,12 +44,12 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td>no use</td>
+    <td>preamp bias</td>
     <td>137</td>
     <td>7</td>
     <td>8</td>
     <td>136</td>
-    <td>no use</td>
+    <td>preamp envpa</td>
   </tr>
 
   <tr>
@@ -80,12 +80,12 @@ Take care, signals are not buffered and are directly connected to the FPGA.
   </tr>
 
   <tr>
-    <td>no use</td>
+    <td>reserved for fpga SDA</td>
     <td>119</td>
     <td>15</td>
     <td>16</td>
     <td>115</td>
-    <td>no use</td>
+    <td>reserved for fpga SCL</td>
   </tr>
 
   <tr>
