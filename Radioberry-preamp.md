@@ -114,3 +114,10 @@ Connecting the board (12V is required to connect) and by opening a command windo
 it is possible to detect the attached devices: sudo i2cdetect -y 1
 
 
+### Setup
+
+Use the radioberry development release to make use of this board: https://github.com/pa3gsb/Radioberry-2.x/releases
+
+Please be aware you need to setup the BIAS only once when starting using the amplifier.
+
+
