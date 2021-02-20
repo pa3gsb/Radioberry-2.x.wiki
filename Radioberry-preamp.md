@@ -133,4 +133,6 @@ Use the radioberry development release to make use of this board: https://github
 
 Please be aware you need to setup the BIAS only once when starting using the amplifier.
 
+### Standalone use
 
+Also important to note is that the preamp board can also be used as a standalone PA board.
