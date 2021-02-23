@@ -18,7 +18,9 @@ It is possible to install a stable version or a development version.
 
 Checking your installation can be done by executing the following commands: 
 
-All components will provide the version information!
+All components will provide the version information! 
+
+(Note: The versions showed below are here as example)
 
 **_$ sudo modinfo radioberry_**
 
@@ -87,7 +89,10 @@ All components will provide the version information!
 
 `===========================================================================`
 
+## Online check
 
+If you are using the latest development version of the radioberry software and your radio is connected to the internet you can check your status also online.
+See for more details: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-Registration
 
 ## Next
 Do you like to run pihpsdr see https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR for instructions.
