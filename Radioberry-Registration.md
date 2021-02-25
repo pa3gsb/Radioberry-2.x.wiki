@@ -16,8 +16,8 @@ If you specify in a folder :
 
 a  file called:  radioberry.props
 
-containing :
-call=xxxx
-locator=xxxx
+containing :<br/>
+call=xxxx <br/>
+locator=xxxx <br/>
 
 Having the locator it is also possible to create a map, a future project!
