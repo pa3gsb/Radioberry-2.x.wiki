@@ -108,6 +108,8 @@ Take care, signals are not buffered and are directly connected to the FPGA.
 
 </table>
 
+[[images/radioberry-cn301.PNG]]
+
 ## Remarks
 
 The keyer connections are using a weak pull up of the FPGA; as said be carefull... direct connection with FPGA.
