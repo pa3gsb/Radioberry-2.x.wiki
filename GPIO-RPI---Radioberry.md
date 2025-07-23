@@ -449,7 +449,7 @@ RPI-4 Layout but also RPI-5 no PIO mode.
     <td>36</td>
     <td>16</td>
     <td>46</td> 
-    <td>pi_rx_data[3]</td>
+    <td>No use</td>
   </tr>
 
  <tr>
