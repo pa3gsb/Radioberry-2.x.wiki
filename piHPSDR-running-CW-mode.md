@@ -6,7 +6,7 @@ Use the pihpsdr maintained by Christoph, DL1YCF.
 
 Setting up your pihpsdr with GPIO.
  
-https://github.com/dl1ycf/pihpsdr/releases/download/v2.3/piHPSDR-Manual.pdf
+https://github.com/dl1ycf/pihpsdr/releases/download/v2.5/piHPSDR-Manual.pdf
   
 * Appendix E Attaching Morse Keys or Paddles
 * Appendix G Compile-time options
