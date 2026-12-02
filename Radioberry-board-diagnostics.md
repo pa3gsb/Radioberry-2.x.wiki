@@ -14,7 +14,7 @@
 
 ## Installing
 
-rbtest is already on the Radioberry image. To install it yourself, from the `rbtest` folder in `SBC/rpi-5`:
+rbtest is already on the Radioberry image. To install it yourself, from the folder `SBC/rpi-5/diagnostics/rbtest` of the Radioberry-2.x repository:
 
 ```
 sudo bash install.sh
