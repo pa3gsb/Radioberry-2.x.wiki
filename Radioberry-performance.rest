@@ -16,9 +16,43 @@ for a receiver channel.
 
 This radioberry variant implements max 4 RX channels, the data of these streams must be retrieved by the SBC.
 
-^^^^^^^^^^^^^^^^^^^^^^^
-Getting to some detail of the internals of the radioberry.
-^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^
+Raspberry Pi 5: PIO mode
+^^^^^^^^^^^^^^^^^^^^^^^^
+The Raspberry Pi 5 is the preferred one for new development, and it handles the data flow in a new way.
+
+The Pi 5 uses the RP1 controller for GPIO and other I/O. RP1 connects to the main processor over PCIe. 
+Its programmable I/O (PIO) state machines work together with DMA to stream the IQ samples; the CPU no longer 
+reads the GPIO pins bit by bit.
+
+The radioberry kernel driver for the Pi 5:
+
+- loads the FPGA gateware,
+- controls the radio over SPI,
+- receives IQ samples using one PIO state machine, DMA and six GPIO pins (clock, ready and 4 data lines),
+- transmits IQ samples using one PIO state machine, DMA and three GPIO pins (clock, ready and 1 data line).
+
+The driver moves RX samples in DMA blocks of about 4 ms at every sample rate, with two blocks in flight. 
+The kernel threads rb2-rx and rb2-tx submit the DMA blocks with realtime priority (SCHED_FIFO), so a busy CPU 
+does not delay them. A steady RX flow matters for TX as well, because the PC paces its TX packets on the RX 
+packets it receives.
+
+The firmware runs with realtime priority (CPUSchedulingPolicy=fifo in radioberry.service). Without it, a CPU load 
+such as stress-ng --cpu 4 caused about 1.5% sample loss; with it, nothing was lost.
+
+You can check the streams yourself. The driver counts what passes through the RX and TX streams:
+
+    cat /sys/bus/platform/devices/radioberry/rx_stats
+    cat /sys/bus/platform/devices/radioberry/tx_stats
+
+rx_bytes_dropped and rx_fifo_resets must stay 0. The meaning of all counters is in the README of the driver:
+https://github.com/pa3gsb/Radioberry-2.x/tree/master/SBC/rpi-5/device_driver/pio-mode/driver
+
+Video about the Pi 5 and PIO mode: https://www.youtube.com/watch?v=v34ROMQqOaA
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Getting to some detail of the internals of the radioberry (RPI-4, GPIO mode).
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 The RX stream is read using 4 data and 1 clk GPIO pin. The data is retrieved via 'bit-banging' method. Iam using
 a so called DDR, double date rate, algoritm. Iam reading 4 bits by setting the clock high, when the clock is going low the
 next 4 bits are read. For TX the same is done.
