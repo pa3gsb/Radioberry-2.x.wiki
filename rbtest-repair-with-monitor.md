@@ -16,7 +16,7 @@ rbtest first runs layers 0–3 (loading, SPI, Pi clock). Then it sets the AD9866
 - the SPI to the AD9866 (write and read back a register);
 - whether the AD9866 still has its settings. If not, the AD9866 has restarted (supply or RESET briefly gone); rbtest reports that and sets it up again.
 
-Each line shows a state: `OK`, `GEEN KLOK` (no clock), `AD9866 HERSTART` (restarted), `AFWIJKENDE KLOK` (wrong frequency) or `GEEN SPI` (no SPI). When the state changes, the line also shows how long the previous state lasted. Stop with Ctrl-C; you then get a summary.
+Each line shows a state: `OK`, `NO CLOCK`, `AD9866 RESTARTED`, `WRONG CLOCK` or `NO SPI`. When the state changes, the line also shows how long the previous state lasted. Stop with Ctrl-C; you then get a summary.
 
 ## Finding a heat-sensitive joint
 
@@ -26,7 +26,7 @@ Each line shows a state: `OK`, `GEEN KLOK` (no clock), `AD9866 HERSTART` (restar
 4. Watch the state:
    - the clock disappears when warm and comes back when cooled: a heat-sensitive joint (often the exposed pad, see below);
    - the clock stays away while the SPI stays OK: more likely the AD9866 itself;
-   - `AD9866 HERSTART`: the supply or RESET is briefly interrupted; check the ferrites FB402–FB406 and the RESET line.
+   - `AD9866 RESTARTED`: the supply or RESET is briefly interrupted; check the ferrites FB402–FB406 and the RESET line.
 
 ## The exposed pad (EPAD) of the AD9866
 
@@ -59,7 +59,7 @@ After the repair: check for bridges with a magnifier (especially around AD9866 p
 What rbtest showed:
 
 - layers 0–4: PASS (the FPGA loads, SPI and Pi clock work, all Pi pins OK);
-- layer 5: *de AD9866 maakt geen interne klok; de SPI werkt wel* (the AD9866 makes no internal clock; the SPI does work).
+- layer 5: *the AD9866 makes no internal clock; the SPI does work*.
 
 What rbtest had already ruled out:
 

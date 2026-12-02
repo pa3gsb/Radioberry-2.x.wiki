@@ -9,7 +9,7 @@
 - A Raspberry Pi 5 with the Radioberry board on it.
 - The Radioberry image, or Raspberry Pi OS (64-bit) with rbtest installed.
 - No antenna on the RX input (or a 50 Ω load).
-- Only for `--tx-actief`: a dummy load on the TX output.
+- Only for `--tx-active`: a dummy load on the TX output.
 - For repairs: a multimeter, and preferably a scope or frequency counter.
 
 ## Installing
@@ -34,7 +34,7 @@ sudo rbtest --forum -j report.json
 - rbtest loads its own test gateware into the FPGA. It detects by itself whether the board has a 10CL016 or a 10CL025.
 - The Radioberry driver uses the same SPI and GPIO lines. rbtest stops the radioberry service and the driver first, and puts them back after the test. The driver then loads the normal gateware again. If that fails (for example on a broken board), reboot the Pi.
 - `--forum` prints a short summary at the end that you can share. `-j` writes the full report as JSON.
-- The messages of rbtest are in Dutch. Each failure has a `hint:` line with the likely cause and the first measuring point.
+- Each failure has a `hint:` line with the likely cause and the first measuring point.
 
 Useful options:
 
@@ -44,8 +44,8 @@ Useful options:
 | `-c` | do not stop at the first FAIL |
 | `-d cl016` / `-d cl025` | force the FPGA type |
 | `--monitor` | watch the AD9866 clock every second, for loose and heat-sensitive solder joints (see [Repair with --monitor](rbtest-repair-with-monitor)) |
-| `--tx-actief` | also test the TX path: test tone, PTT internal and envelope. **Connect a dummy load first.** |
-| `--driver-uit` | leave the Radioberry driver stopped after the test |
+| `--tx-active` | also test the TX path: test tone, PTT internal and envelope. **Connect a dummy load first.** |
+| `--keep-driver-off` | leave the Radioberry driver stopped after the test |
 | `-r DIR` | save the raw RX samples as CSV |
 | `-v` | more output |
 
@@ -67,7 +67,7 @@ Each layer builds on the one before. A failure in a low layer makes the higher l
 | 5d | FPGA PLL | the FPGA PLL locks on CLKOUT1 and gives the right frequencies |
 | 6 | AD9866 data bus | the 6-bit TX and RX bus and TXSYNC/RXSYNC work (digital loopback in the AD9866) |
 | 7 | RX path | ADC, PGA and RX input work: noise follows the gain, all ADC bits move |
-| 8, 8a | I/O lines, TX tone | PTT, envelope, CW and tip/ring lines; with `--tx-actief` a test tone through the TX path |
+| 8, 8a | I/O lines, TX tone | PTT, envelope, CW and tip/ring lines; with `--tx-active` a test tone through the TX path |
 
 What to do with a FAIL: see [From FAIL to measuring point](rbtest-from-FAIL-to-measuring-point).
 
@@ -82,7 +82,7 @@ Measured on a good board with a 10CL025, without antenna. Your values will diffe
 | RX noise at +48 dB PGA | 22.8 LSB RMS |
 | DC offset (−12 / +12 / +36 / +48 dB) | −11.5 / −2 / −23.8 / −67.8 LSB |
 | Spurious lines on RX | 1.931 MHz and its 4th harmonic 7.725 MHz (about 20 dB above the noise floor) |
-| TX tone 7.1 MHz on RX at +48 dB (`--tx-actief`) | +20 dB |
+| TX tone 7.1 MHz on RX at +48 dB (`--tx-active`) | +20 dB |
 
 ## Sharing a report
 

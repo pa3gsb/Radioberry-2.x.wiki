@@ -18,10 +18,10 @@ The message names the step that went wrong. In order:
 
 | Step | Likely cause | Measure |
 |---|---|---|
-| NSTATUS does not follow NCONFIG | NCONFIG or NSTATUS line, or the FPGA has no power | the FPGA supplies (3V3, 2V5, 1V2); the NCONFIG and NSTATUS lines between header and FPGA |
-| CONF_DONE not low at start | CONF_DONE line shorted to 3V3, or missing pull-up/down | the CONF_DONE line |
+| NSTATUS does not follow NCONFIG | NCONFIG or NSTATUS line, or the FPGA has no power | the FPGA supplies (1V2 IC204, 2V5 IC201, 3V3 IC203); NCONFIG (header 13 → FPGA 14), NSTATUS (header 37 → FPGA 9, pull-up R302) |
+| CONF_DONE not low at start | CONF_DONE stuck high or open (the pull-up R301 pulls an open line high) | CONF_DONE (header 15 → FPGA 92) |
 | NSTATUS goes low during loading | bit errors on DATA0 or DCLK, or the wrong image | DATA0 (header 33 → 13), DCLK (header 18 → 12); bad joints on the FPGA |
-| CONF_DONE stays low after loading | the bitstream did not arrive completely | same as above |
+| CONF_DONE stays low after loading | the bitstream did not arrive completely | DATA0, DCLK; the .rbf must be for Cyclone 10 LP |
 | both images are refused | rbtest tried CL016 and CL025 | DATA0/DCLK; check that the .rbf files are not damaged |
 
 ## Layer 2: SPI registers
@@ -110,4 +110,4 @@ Run without antenna. The digital bus is already proven in layer 6, so a failure 
 |---|---|
 | output reads back wrong | short to 3V3 or GND on that line (PTT internal/external, envelope PA/bias) |
 | input low at rest (WARN) | key pressed, or short to GND (tip, ring, CW L, CW R) |
-| TX tone not visible on RX (`--tx-actief`) | TX path: TxDAC, IAMP, TX filter, or the relay/PTT path |
+| TX tone not visible on RX (`--tx-active`) | TX path: TxDAC, IAMP, TX filter, or the relay/PTT path |
