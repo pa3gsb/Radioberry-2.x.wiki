@@ -63,7 +63,7 @@ This is asking for an improvement, which is already on the wish list for a long 
 
 Can this be solved? Yes it can.
 
-The firmware is running @linux distro, raspbian linux for the raspberry pi. Linux is running in so called kernel module processes and
+The firmware is running on Linux, Raspberry Pi OS for the raspberry pi. Linux is running in so called kernel module processes and
 the apps are normally running in the so called userspace. Everyone programming for microcontrollers is aware of interrupts; linux does support this also.
 
 In userspace it is as far as i know not possible to handle interrupts. Making a device driver for the radioberry which runs in the kernel

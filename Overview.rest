@@ -17,7 +17,7 @@ forming a Software Defined Radio (SDR).
 So the radioberry radio consist of 2 base module
 
 - radioberry card
-- raspberry pi (RPI-4)
+- raspberry pi (the Raspberry Pi 5 is the preferred one for new development)
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 radiobery card
@@ -77,7 +77,7 @@ for a receiver channel.
 
 For all the receiver channels the same data rate (sample rate) is used, as a result of the openHPSDR Protocol-1 description.
 
-Using the openHPSDR protocol-2 it is possible to use different sample rates per channel.
+The openHPSDR Protocol-2 allows different sample rates per channel, but the radioberry does not support Protocol-2.
 
 The radioberry is using the P-1; an hermeslite-2 gateware variant, using the radioberry firmware software component.
 
@@ -93,7 +93,7 @@ There are install scripts to install the radioberry software on the raspberry pi
 
 The scripts will build and install the radioberry kernel module.
 
-For more info about the kernel see the readme: https://github.com/pa3gsb/Radioberry-2.x/tree/master/SBC/rpi-4/device_driver/driver
+For more info about the kernel see the readme: https://github.com/pa3gsb/Radioberry-2.x/tree/master/SBC/rpi-5/device_driver/pio-mode/driver
 
 This kernel module takes also care of loading the gateware into the FPGA. 
 The kernel module implemenst the radioberry as a device wihtin the linux system.
@@ -102,7 +102,7 @@ This radioberry device is used by the radioberry firmware, which implements the 
 pihpsdr, linhpsdr, quisk, SPARK, Powersdr etc. 
 
 Using the systemd - system and service manager of the linux;
-More reading see the readme; how to control this service:  https://github.com/pa3gsb/Radioberry-2.x/tree/master/SBC/rpi-4/device_driver/systemd
+More reading see the readme; how to control this service:  https://github.com/pa3gsb/Radioberry-2.x/tree/master/SBC/rpi-5/device_driver/systemd
 
 
 Having setup the radioberry software you are able to run an SDR program on a different computer using ethernet connection.

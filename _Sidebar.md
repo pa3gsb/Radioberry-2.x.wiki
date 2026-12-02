@@ -4,7 +4,7 @@
 * [Radioberry Software Stack][softwarestack]
 * [Raspberry PI][raspberrypi]
 * [Radioberry configuration][radioberry]
-* [Installing WDSP and PIHPSDR][pihpsdr]
+* [SDR programs: piHPSDR, Thetis][pihpsdr]
 * [GPIO - Radioberry][gpio]
 * [Radioberry IO][rbio]
 * [Radioberry amplifier][preamp]

@@ -1,102 +1,92 @@
 # Radioberry configuration
 
-The radioberry running on a RPI4 
+The Raspberry Pi 5 is the preferred one for new development. This page describes the installation on the Pi 5.
 
-I have created a shell script for installing the radioberry software.
+## Requirements
 
-See the release information page https://github.com/pa3gsb/Radioberry-2.x/releases
+- Raspberry Pi 5 with 64-bit Raspberry Pi OS.
+- Linux kernel 6.18.60+rpt-rpi-2712 or newer (check with `uname -r`).
 
-See release information how to get the install script on to your raspberry pi.
+The install script checks this and stops on an older kernel. Update first with:
+
+    sudo apt update && sudo apt full-upgrade && sudo reboot
 
 ## Install
 
-Follow the instructions in the release notes.
+I have created a shell script that installs the whole Radioberry software stack for the Pi 5:
 
-It is possible to install a stable version or a development version.
+- the gateware (CL016 or CL025),
+- the kernel driver (RP1-PIO mode) and the device tree overlay,
+- the firmware,
+- the radioberry service.
+
+See the release information page for the details: https://github.com/pa3gsb/Radioberry-2.x/releases
+
+Open a command window and execute the following commands:
+
+    cd /tmp
+    wget https://raw.githubusercontent.com/pa3gsb/Radioberry-2.x/master/SBC/rpi-5/releases/dev/radioberry_install.sh
+    sudo chmod +x radioberry_install.sh
+    ./radioberry_install.sh
+
+After the first installation, reboot the Pi to activate the radioberry device tree overlay; the script tells you when this is needed.
 
 ## Check
 
-Checking your installation can be done by executing the following commands: 
+All components provide version information. The versions on your Pi will differ from the examples.
 
-All components will provide the version information! 
+**Kernel driver**
 
-(Note: The versions showed below are here as example)
+    sudo modinfo radioberry
 
-**_$ sudo modinfo radioberry_**
+Look for `description: Radioberry SDR device driver. (rpi-5)` and the `version` line.
 
-`filename:       /lib/modules/5.4.51-v7l+/kernel/drivers/sdr/radioberry.ko`
+**Device**
 
-`version:        0.7`
+    ls -l /dev/radioberry
 
-`license:        GPL`
+The device must exist; the driver creates it after loading the gateware into the FPGA.
 
-`description:    Radioberry SDR device driver. (rpi-4)`
+**Service**
 
-`author:         Johan Maas - pa3gsb@gmail.com`
+    sudo systemctl status radioberry
 
-`srcversion:     753F1653130B45CCCC5FE2A`
+The service must be `active (running)`.
 
-`alias:          of:N*T*Csdr,radioberryC*`
+**Firmware**
 
-`alias:          of:N*T*Csdr,radioberry`
+To see the firmware output, stop the service and start the firmware by hand:
 
-`depends:        `
+    sudo systemctl stop radioberry
+    sudo radioberry
 
-`name:           radioberry`
+The firmware shows its build version and the gateware version, and starts the packet parts:
 
-`vermagic:       5.4.51-v7l+ SMP mod_unload modversions ARMv7 p2v8` 
+    ====================================================================
+    ====================================================================
+                            Radioberry V2.0
 
+            Build version: 5.1.0
 
+            Have fun Johan PA3GSB
 
+            Report requests or bugs to <pa3gsb@gmail.com>.
+    ====================================================================
+    ====================================================================
+    Radioberry gateware version <major>-<minor>.
+    Radioberry, Starting packet control part.
+    Radioberry, Starting packet tx part.
+    Radioberry, Starting packet rx part.
 
-**$ sudo systemctl stop radioberry**
+Stop it with Ctrl-C and start the service again:
 
-
-
-**$ sudo radioberry**
-
-
-`====================================================================`
-
-`====================================================================`
-
-			`Radioberry V2.0  RPI-4 version`
-
-
-	`Supports 4 receivers and 1 transmitter.`
-
-	`Build version: rpi-4-2020-11-29`
-
-	`Have fune Johan PA3GSB`
-
-
-	`Report bugs to <pa3gsb@gmail.com>.`
-`====================================================================`
-
-`====================================================================`
-
-`Radioberry gateware version 72-3.`
-
-`Radioberry firmware initialisation succesfully executed.`
-
-`No alex or generic filters interface board connected to radioberry`
-
-`Radioberry, Starting packet rx part. `
-
-`Radioberry, Starting packet control part. `
-
-`Radioberry, Starting packet tx part. `
-
-`===========================================================================`
+    sudo systemctl start radioberry
 
 ## Board check
 
-Something not working? On the Raspberry Pi 5 you can test the board layer by layer with rbtest.
+Something not working? You can test the board layer by layer with rbtest.
 See: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-board-diagnostics
 
 ## Next
+
 Do you like to run pihpsdr see https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR for instructions.
-
-	
-
-

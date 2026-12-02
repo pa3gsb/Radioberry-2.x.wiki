@@ -19,10 +19,10 @@ The wiki and the GitHub repository must help anyone who wants to use this wonder
 ***
 
 The radioberry consists of 2 components:
-* raspberry pi (RPI4)
+* raspberry pi (the Raspberry Pi 5 is the preferred one for new development)
 * radioberry card (raspberry hat)
 
-The rapsberry pi runs the Raspberry Pi Operating System (previously called Raspbian).
+The Raspberry Pi runs Raspberry Pi OS.
 
 See [GitHub](https://github.com/pa3gsb/RadioBerry-2.x) for all open source hardware, firmware and software.
 

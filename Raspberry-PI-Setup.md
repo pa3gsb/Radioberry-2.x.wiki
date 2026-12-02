@@ -1,8 +1,8 @@
 # Raspberry PI (RPI) Setup.
 
-The raspberry pi must be running the Raspberry Pi Operating System (aka raspbian), based on Debian.
+The Raspberry Pi must be running Raspberry Pi OS, based on Debian.
 
-RPI4 is the target for running the radioberry! 
+The Raspberry Pi 5 is the preferred one for new development! 
 
 
 ## Getting the software.

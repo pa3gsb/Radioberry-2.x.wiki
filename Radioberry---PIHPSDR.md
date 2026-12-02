@@ -1,18 +1,17 @@
+# Running an SDR program
 
-# PIHPSDR 
+The radioberry uses the openHPSDR Protocol-1. You can run the SDR program on the Raspberry Pi itself, or on another computer in the network.
 
-## Running piHPSDR
+## piHPSDR on the Raspberry Pi
 
+piHPSDR is maintained by Christoph van Wüllen, DL1YCF:
 
-I have created a shell script for installing the pihpsdr software.
+https://github.com/dl1ycf/pihpsdr
 
-See the release information page https://github.com/pa3gsb/Radioberry-2.x/releases
+There you can read how to compile and install piHPSDR on the Raspberry Pi. The repository has a README and a manual with the instructions; the WDSP library is part of the repository.
 
-Look for the information and instructions for running the pihpsdr_install.sh command.
+For using CW with piHPSDR, see [piHPSDR - CW](https://github.com/pa3gsb/Radioberry-2.x/wiki/piHPSDR-running-CW-mode).
 
-If it is a new installation you need to select 'wdsp';  This wdsp library is a prerequisite for running the pihpsdr software.
+## Thetis on a PC
 
-Next choose the option: pihpsdr; which will install the pihpsdr software on your raspberry pi.
-
-An icon will be added to your desktop; clicking on it will start your installed pihpsdr program.
-
+You can also connect to the radioberry over the network with an SDR program on a PC, for example Thetis on Windows. The radioberry firmware (the radioberry service) must be running on the Raspberry Pi, and the PC must be in the same network.
