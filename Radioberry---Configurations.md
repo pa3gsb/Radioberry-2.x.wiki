@@ -89,10 +89,10 @@ All components will provide the version information!
 
 `===========================================================================`
 
-## Online check
+## Board check
 
-If you are using the latest development version of the radioberry software and your radio is connected to the internet you can check your status also online.
-See for more details: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-Registration
+Something not working? On the Raspberry Pi 5 you can test the board layer by layer with rbtest.
+See: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-board-diagnostics
 
 ## Next
 Do you like to run pihpsdr see https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry---PIHPSDR for instructions.

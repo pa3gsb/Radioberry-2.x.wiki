@@ -8,11 +8,10 @@
 * [GPIO - Radioberry][gpio]
 * [Radioberry IO][rbio]
 * [Radioberry amplifier][preamp]
-* [Radioberry registration][reg]
 * [Performance][perf]
 * [Openwebrx][owrx]
 * [piHPSDR - CW][rbcw]
-* [Hints][ideas]
+* [Board diagnostics (rbtest)][rbtest]
 
 [home]: https://github.com/pa3gsb/Radioberry-2.x/wiki
 [overview]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Overview
@@ -23,8 +22,7 @@
 [gpio]: https://github.com/pa3gsb/Radioberry-2.x/wiki/GPIO-RPI---Radioberry
 [rbio]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-In-Output
 [preamp]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-preamp
-[reg]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-Registration
 [perf]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-performance
 [owrx]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Openwebrx---radioberry
 [rbcw]: https://github.com/pa3gsb/Radioberry-2.x/wiki/piHPSDR-running-CW-mode
-[ideas]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Hints-for-getting-your-Radioberry-up-and-running
+[rbtest]: https://github.com/pa3gsb/Radioberry-2.x/wiki/Radioberry-board-diagnostics
